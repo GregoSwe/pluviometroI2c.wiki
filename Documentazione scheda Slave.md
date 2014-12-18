@@ -27,7 +27,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 ### Descrizione dei metodi
-**[[MemoryHandlerClass() -ref]]**
+**[MemoryHandlerClass()ref]**
 ### Attributi
 - private:
 
