@@ -10,24 +10,24 @@ Inoltre vengono fornite funzionalità per l'ottimizzazione dello spazio occupato
 Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
 ### Metodi
-* public: 
- * [[MemoryHandlerClass()|MemoryHandlerClass()]];
- * void storeTimestamp(); 
- * int newTimestamp();  
- * byte* getNewTimestamp(bool _letUnread); 
- * byte* getNewTimestamp(int _from,int _howmany,bool _letUnread);
- * int memoryUsed();                 
- * byte* getMemoryUsed();
- * byte *getMemoryUsed(int _from,int _howMany);
- * void checkInterrupt();
- * void interrupt();
- * int eraseMemory();           
+* `public:` 
+ * `[[MemoryHandlerClass()|MemoryHandlerClass()]];`
+ * `void storeTimestamp();` 
+ * `int newTimestamp();`
+ * `byte* getNewTimestamp(bool _letUnread);` 
+ * `byte* getNewTimestamp(int _from,int _howmany,bool _letUnread);`
+ * `int memoryUsed();`
+ * `byte* getMemoryUsed();`
+ * `byte *getMemoryUsed(int _from,int _howMany);`
+ * `void checkInterrupt();`
+ * `void interrupt();`
+ * `int eraseMemory();`           
 
 - private:
 
 
 ### Descrizione dei metodi
-**[MemoryHandlerClass()ref]**
+**[[MemoryHandlerClass()]]**
 ### Attributi
 - private:
 
