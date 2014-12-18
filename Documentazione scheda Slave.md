@@ -1,3 +1,13 @@
+#Indice
+
+- [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
+ - [[ MemoryHandler | Documentazione-scheda-Slave#MemoryHandler ]]
+  - [[ Attributi | Documentazione-scheda-Slave#Attributi ]]
+   - [[ | ]]
+  - [[ | ]]
+   - [[ | ]]
+ - [[ | ]]
+
 # PluviometroI2C\_Slave
 Questo package ha lo scopo di raggruppare tutte le componenti software dedicate alla gestione della scheda Arduino collegata al pluviometro e all'interrogazione delle componenti hardware connesse tramite I2C : 
 *  Memoria  EEPROM 24LC256 da 32kb;
