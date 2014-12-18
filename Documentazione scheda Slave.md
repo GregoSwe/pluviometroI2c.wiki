@@ -21,13 +21,13 @@ Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occup
 # Componenti software:
 ## [MemoryHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
 
-[[ torna su | Documentazione-scheda-Slave]]
+[[ torna su | Documentazione-scheda-Slave#]]
 
 Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
 ## Attributi
 
-[[ torna su | Documentazione-scheda-Slave]]
+[[ torna su | Documentazione-scheda-Slave#]]
 
 **Pubblici:**
 
@@ -47,7 +47,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         
 ###Descrizione degli attributi
 
-[[ torna su | Documentazione-scheda-Slave]]
+[[ torna su | Documentazione-scheda-Slave#]]
 
 **Pubblici**
 
@@ -71,7 +71,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 \** `posizione_fisica = posizione_logica \* numero_byte_per_timestamp` numero_byte_per_timestamp = 6. 
 ## Metodi
 
-[[ torna su | Documentazione-scheda-Slave]]
+[[ torna su | Documentazione-scheda-Slave#]]
 
 **Pubblici:**    
 
@@ -108,7 +108,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 ### Descrizione dei metodi
 
-[[ torna su | Documentazione-scheda-Slave]]
+[[ torna su | Documentazione-scheda-Slave#]]
 
 **MemoryHandlerClass()**
 
