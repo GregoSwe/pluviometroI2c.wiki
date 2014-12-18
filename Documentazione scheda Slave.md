@@ -11,7 +11,7 @@ Componente software adibita alla gestione, in lettura e scrittura, della memoria
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
 ### Metodi
 * public: 
- * [[MemoryHandlerClass() link |MemoryHandlerClass()]];
+ * [[MemoryHandlerClass()|MemoryHandlerClass()]];
  * void storeTimestamp(); 
  * int newTimestamp();  
  * byte* getNewTimestamp(bool _letUnread); 
@@ -27,7 +27,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 ### Descrizione dei metodi
-**[[MemoryHandlerClass()]]**
+**[[MemoryHandlerClass() -ref]]**
 ### Attributi
 - private:
 
