@@ -2,10 +2,10 @@
 
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
 - [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
-  - [[ Attributi | Documentazione-scheda-Slave#attributi ]]
-    - [[ Descrizione Attributi | Documentazione-scheda-Slave#descrizione-degli-attributi]]
+  - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
+    - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
-    - [[ Descrizione Metodi| Documentazione-scheda-Slave#descrizione-dei-metodi]]
+    - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
 - [[ MasterComunicationHandler | ]]
 
 # PluviometroI2C\_Slave 
@@ -25,7 +25,7 @@ Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occup
 
 Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
-## (MH) Attributi
+## MH Attributi
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
@@ -45,7 +45,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         int unsigned timestampCount; 
         bool interrupted;     
         
-###Descrizione degli attributi
+### MH Descrizione degli attributi
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
@@ -106,7 +106,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 
-### Descrizione dei metodi
+### MH Descrizione dei metodi
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
