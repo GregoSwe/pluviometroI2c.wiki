@@ -13,10 +13,11 @@ In questa sezione si introduce come i singoli timestamp vengano salvati ottimizz
 - Contatore -> rappresentante il numero di timestamp registrato dall'ultima lettura.
 
 L'insieme di questi sette elementi costituiscono un Timestamp.
-Utilizzando un singolo byte per ciascuna delle precedenti informazioni e due byte per il contatore ogni timestamp occuperebbe 8byte in memoria. [Nel caso di 32Kb di memoria avremmo 4096 timestamp salvabili].
+Utilizzando un singolo byte per ciascuna delle precedenti informazioni e due byte per il contatore ogni timestamp occuperebbe 8byte in memoria. 
+[Nel caso di 32Kb di memoria avremmo 4096 timestamp salvabili].
 
 La rappresentazione dei timestamp in memoria avviene invece sfruttando al massimo i singoli bit per la rappresentazione dei numeri, così usando 6byte invece che 8 [5461 timestamp salvabili] :
-
+********
 * 2 byte per la data:
  * 5 bit giorno :  0-31;
  * 4 bit mese   :  0-11;
@@ -26,6 +27,7 @@ La rappresentazione dei timestamp in memoria avviene invece sfruttando al massim
  * 6 bit minuti : 0-59;  
  * 6 bit secondi :  0-59.
 * 7 bit + 1 byte per il contatore : 0-32767.
+********
 
 Venendo rappresentati nel seguente modo in memoria:
 
