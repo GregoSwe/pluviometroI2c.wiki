@@ -6,7 +6,11 @@
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
-- [[ MasterComunicationHandler | ]]
+- [[ MasterComunicationHandler | Documentazione-scheda-Slave#mastercomunicationhandler ]]
+ - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
+    - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
+  - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
+    - [[ Descrizione Metodi| Documentazione-scheda-Slave#mch-descrizione-dei-metodi]]
 
 # PluviometroI2C\_Slave 
 
@@ -118,3 +122,19 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 ## [MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
+
+## MCH Attributi
+
+[[ torna su | Documentazione-scheda-Slave#]]
+
+### MCH Descrizione degli attributi
+
+[[ torna su | Documentazione-scheda-Slave#]]
+
+## MCH Metodi
+
+[[ torna su | Documentazione-scheda-Slave#]]
+
+### MCH Descrizione dei metodi
+
+[[ torna su | Documentazione-scheda-Slave#]]
