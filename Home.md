@@ -5,6 +5,7 @@ Librerie utilizzate :#include <DS1307RTC.h>
 - [Wire.h](http://arduino.cc/en/reference/wire);
 - [DS1307RTC.h](https://www.pjrc.com/teensy/td_libs_DS1307RTC.html);
 - [EEPROM.h](http://arduino.cc/en/Reference/EEPROM).
+
 *********************************
 Documentazione:
 - [Scheda Slave](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave)
