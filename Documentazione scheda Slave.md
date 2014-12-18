@@ -35,6 +35,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - \*`int unsigned currentPosition` -> intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
 - \* `int unsigned lastTimestampPosition;` -> intero che rappresenta la posizione logica\** dell'ultimo timestamp letto dalla scheda Master;
 - \* `int unsigned timestampCount` -> intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
+- ` bool interrupted` -> booleana rappresentante la necessità di effettuare un salvataggio in memoria del timestamp.
 
 
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
