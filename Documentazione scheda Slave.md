@@ -23,7 +23,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         int MAXSTACK;   
         int unsigned currentPosition;      
         int unsigned lastTimestampPosition;
-        int unsigned timestampCount;  timestamp
+        int unsigned timestampCount; 
         bool interrupted;     
         
 ###Descrizione degli attributi
@@ -33,12 +33,13 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
 - `int MAXSTACK` -> intero dipendende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
 - \*`int unsigned currentPosition` -> intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
+- \* `int unsigned lastTimestampPosition;` -> intero che rappresenta la posizione logica\** dell'ultimo timestamp letto dalla scheda Master;
+- \* `int unsigned timestampCount` -> intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
 
-- \* `int unsigned lastTimestampPosition;`
 
+\* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
-\*Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe;
-\** [`posizione_fisica=posizione_logica*numero_byte_per_timestamp (6)`]. 
+\** `posizione_fisica=posizione_logica*numero_byte_per_timestamp (6)`. 
 
 ## Metodi
 **Pubblici:**    
