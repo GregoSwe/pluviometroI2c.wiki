@@ -117,4 +117,4 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 
-[MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)(https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler).
+## [MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)(https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
