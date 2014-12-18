@@ -1,7 +1,7 @@
 #Indice
 
 - [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
- - [[ MemoryHandler | Documentazione-scheda-Slave#MemoryHandler ]]
+ - [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
   - [[ Attributi | Documentazione-scheda-Slave#Attributi ]]
    - [[ | ]]
   - [[ | ]]
