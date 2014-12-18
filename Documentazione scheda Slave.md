@@ -123,6 +123,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 ## [MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
 
+[[ torna su | Documentazione-scheda-Slave#]]
+
 ## MCH Attributi
 
 [[ torna su | Documentazione-scheda-Slave#]]
