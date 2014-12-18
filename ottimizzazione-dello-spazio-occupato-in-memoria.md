@@ -3,20 +3,20 @@ In questa sezione si introduce come i singoli timestamp vengano salvati ottimizz
 
 **Timestamp** -> con timestamp si intende un insieme di dati composti da:
 - Data;
-    - Giorno;
-    - Mese;
-    - Anno;
+    - Giorno; 1 byte
+    - Mese; 1 byte
+    - Anno; 1 byte
 - Ora;
-    - Ore;
-    - Minuti;
-    - Secondi;
-- Contatore -> rappresentante il numero di timestamp registrato dall'ultima lettura.
+    - Ore; 1 byte
+    - Minuti; 1 byte
+    - Secondi; 1 byte
+- Contatore 2 byte -> rappresentante il numero di timestamp registrato dall'ultima lettura.
 
 L'insieme di questi sette elementi costituiscono un Timestamp.
-Utilizzando un singolo byte per ciascuna delle precedenti informazioni e due byte per il contatore ogni timestamp occuperebbe 8byte in memoria. 
+Utilizzando un singolo byte per ciascuna delle precedenti informazioni e due byte per il contatore ogni timestamp occuperebbe **8byte** in memoria. 
 [Nel caso di 32Kb di memoria avremmo 4096 timestamp salvabili].
 
-La rappresentazione dei timestamp in memoria avviene invece sfruttando al massimo i singoli bit per la rappresentazione dei numeri, così usando 6byte invece che 8 [5461 timestamp salvabili] :
+La rappresentazione dei timestamp in memoria avviene invece sfruttando al massimo i singoli bit per la rappresentazione dei numeri, così usando **6byte** invece che 8 [5461 timestamp salvabili] :
 
 ****
 
