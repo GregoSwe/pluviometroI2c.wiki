@@ -40,8 +40,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
-\** `posizione_fisica=posizione_logica*numero_byte_per_timestamp (6)`. 
-
+\** `posizione_fisica = posizione_logica \* numero_byte_per_timestamp` numero_byte_per_timestamp = 6. 
 ## Metodi
 **Pubblici:**    
 
