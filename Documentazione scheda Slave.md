@@ -4,8 +4,8 @@
 - [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
   - [[ Attributi | Documentazione-scheda-Slave#attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#descrizione-degli-attributi]]
-  - [[ | ]]
-   - [[ | ]]
+  - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
+    - [[ Descrizione Metodi| Documentazione-scheda-Slave#descrizione-dei-metodi]]
  - [[ | ]]
 
 # PluviometroI2C\_Slave 
