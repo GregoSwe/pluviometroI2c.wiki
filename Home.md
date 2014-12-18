@@ -5,3 +5,4 @@ Documentazione:
 - [Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-libreria-Master)
 
 *********************************
+Questo codice viene rilasciato con licenza GPL [GNU GENERAL PUBLIC LICENSE](http://it.wikipedia.org/wiki/GNU_General_Public_License)
