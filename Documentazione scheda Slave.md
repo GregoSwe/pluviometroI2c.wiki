@@ -1,9 +1,9 @@
 #Indice
 
-- [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
- - [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
+[[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
+- [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
   - [[ Attributi | Documentazione-scheda-Slave#attributi ]]
-   - [[ | ]]
+    - [[ Descrizione Attributi | Documentazione-scheda-Slave#descrizione-degli-attributi]]
   - [[ | ]]
    - [[ | ]]
  - [[ | ]]
@@ -48,6 +48,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 ###Descrizione degli attributi
 
 [[ torna su | Documentazione-scheda-Slave]]
+
 **Pubblici**
 
 -
