@@ -1,1 +1,3 @@
-a
+Componenti software:
+- MemoryHandler
+- MasterComunicationHandler
