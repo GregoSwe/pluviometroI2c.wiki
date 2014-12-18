@@ -28,6 +28,12 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         
 ###Descrizione degli attributi
 
+**Pubblici**
+
+-
+
+**Privati**
+
 - `int MEMORYADD` -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
 - `int RTCADD` -> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
 - `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
@@ -37,6 +43,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - \* `int unsigned timestampCount` -> intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
 - ` bool interrupted` -> booleana rappresentante la necessità di effettuare un salvataggio in memoria del timestamp.
 
+-
 
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
