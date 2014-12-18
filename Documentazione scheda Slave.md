@@ -17,7 +17,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 **Privati:**
 
     private:
-        [[int MEMORYADD]|https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave#int-MEMORYADD];      
+        int MEMORYADD;
         int RTCADD;           
         int unsigned MAXMEMORY;        
         int MAXSTACK;   
@@ -28,7 +28,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         
 ###Descrizione degli attributi
 
-* **[int MEMORYADD](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave#int-MEMORYADD)** -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
+* **int MEMORYADD** -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
 * **int RTCADD**      --> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
 * **int unsigned MAXMEMOR** -> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
 
