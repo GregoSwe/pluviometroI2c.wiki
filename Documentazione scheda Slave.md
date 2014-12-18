@@ -32,7 +32,13 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - `int RTCADD` -> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
 - `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
 - `int MAXSTACK` -> intero dipendende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
+- \*`int unsigned currentPosition` -> intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
 
+- \* `int unsigned lastTimestampPosition;`
+
+
+\*Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe;
+\** [`posizione_fisica=posizione_logica*numero_byte_per_timestamp (6)`]. 
 
 ## Metodi
 **Pubblici:**    
