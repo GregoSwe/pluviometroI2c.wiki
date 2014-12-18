@@ -12,4 +12,4 @@ Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.i
 - [Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-libreria-Master)
 
 *********************************
-Questo codice viene rilasciato con licenza GPL [GNU GENERAL PUBLIC LICENSE](http://it.wikipedia.org/wiki/GNU_General_Public_License)
+_Questo codice viene rilasciato con licenza GPL [GNU GENERAL PUBLIC LICENSE](http://it.wikipedia.org/wiki/GNU_General_Public_License)_
