@@ -28,9 +28,10 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         
 ###Descrizione degli attributi
 
-* **int MEMORYADD** -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
-* **int RTCADD**      --> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
-* **int unsigned MAXMEMOR** -> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
+- `int MEMORYADD` -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
+- `int RTCADD` -> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
+- `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
+- `int MAXSTACK` -> intero dipendende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
 
 
 ## Metodi
