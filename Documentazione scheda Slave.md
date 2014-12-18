@@ -25,7 +25,7 @@ Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occup
 
 Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
-## Attributi MH
+## (MH) Attributi
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
