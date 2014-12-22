@@ -255,8 +255,43 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-**MemoryHandlerClass()**
+**Privati**
 
+- ####void ask_time(int * _params);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####void setCounters();
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####void compressInformation(byte * _compressedValue, int * _array);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####void writeEEPROM(unsigned int,byte);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####byte readEEPROM(unsigned int);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####byte * getMemory(int _from,int _to); 
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####int incrementCounters();
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####byte decToBcd(byte _val); 
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####byte bcdToDec(byte _val);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####int getInfo(int _position, int _type);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####int getInfo(byte*_byteArray, int _type);
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####void updateCounter(int, int, int);      
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 
 
