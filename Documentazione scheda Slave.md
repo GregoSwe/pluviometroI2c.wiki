@@ -37,13 +37,13 @@
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mch-descrizione-dei-metodi]]
       - Pubblici
-        - [[ | ]]
-        - [[ | ]]
-        - [[ | ]]
-        - [[ | ]]
+        - [[ MasterComunicationHandlerClass() | Documentazione-scheda-Slave#mastercomunicationhandlerclass]]
+        - [[ void selectAction(byte _actionType) | Documentazione-scheda-Slave#void-selectactionbyte-_actiontype ]]
+        - [[ void prepareAction() | Documentazione-scheda-Slave#void-prepareaction ]]
+        - [[ void executeAction() | Documentazione-scheda-Slave#void-executeaction ]]
       - Privati
-        - [[ | ]]
-        - [[ | ]]
+        - [[ void sendBytes(byte* _bytes,int _howMany) | Documentazione-scheda-Slave#void-sendbytesbyte-_bytesint-_howmany ]]
+        - [[ void sendInteger(int _integer) | Documentazione-scheda-Slave#void-sendintegerint-_integer ]]
 
 
 # PluviometroI2C\_Slave 
