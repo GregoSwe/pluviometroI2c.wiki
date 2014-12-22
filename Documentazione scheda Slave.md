@@ -373,6 +373,11 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+Componente software dedicato alla comunicazione I2C con la scheda Master attraverso un protocollo di istruzioni che prevedono prima la ricezione di un byte con il quale viene deciso il tipo di azione da effettuare e il caricamento in RAM delle varie variabili da inviare e poi su richiesta della scheda Master, i valori precedentemente richiesti vengono inviati.
+Ogni allocazione di memoria nello HEAP viene liberato al momento opportuno.
+
+Questo componente software ha un riferimento a [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler---mh ]]
+
 ## MCH Attributi
 
 **Pubblici:**
