@@ -112,6 +112,10 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 ### MH Descrizione dei metodi
 
+**Pubblici**
+
+`MemoryHandlerClass()` -> Costruttore della classe, nel quale viene chiamato `setCounters()` e inizializzate le variabili [ `MEMORYADD),RTCADD ,MAXMEMORY, MAXSTACK, currentPosition, timestampCount,   lastTimestampPosition` ]
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
 **MemoryHandlerClass()**
