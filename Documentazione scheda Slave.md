@@ -128,7 +128,6 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 **Pubblici**
 
 - ####`MemoryHandlerClass()` 
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
 Costruttore della classe;
@@ -141,7 +140,6 @@ Costruttore della classe;
     - `MAXSTACK`.
 
 - ####`void storeTimestamp()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
@@ -152,13 +150,11 @@ Costruttore della classe;
     - `writeEEPROM()`.
 
 - ####`int newTimestamp()` 
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
 - ####`byte* getNewTimestamp(bool _letUnread)`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
   Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
@@ -176,7 +172,6 @@ Costruttore della classe;
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
@@ -197,13 +192,11 @@ Costruttore della classe;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`int memoryUsed()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
   Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
 
 - ####`byte* getMemoryUsed()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna tutta la memoria utilizzata in memoria;
@@ -213,7 +206,6 @@ Costruttore della classe;
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte *getMemoryUsed(int _from,int _howMany)`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
     Metodo che ritorna un blocco di memoria
@@ -227,15 +219,12 @@ Costruttore della classe;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`void checkInterrupt()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
 - ####`void interrupt()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
 - ####`int eraseMemory()`
-
 [[ torna su | Documentazione-scheda-Slave#]]
 \* Esempio:
 
