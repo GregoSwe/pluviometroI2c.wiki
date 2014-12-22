@@ -1,6 +1,6 @@
 #Indice
 
-<spoiler>
+
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
 - [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler---mh ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
@@ -46,7 +46,7 @@
         - [[ void sendBytes(byte* _bytes,int _howMany) | Documentazione-scheda-Slave#void-sendbytesbyte-_bytesint-_howmany ]]
         - [[ void sendInteger(int _integer) | Documentazione-scheda-Slave#void-sendintegerint-_integer ]]
 
-</spoiler>
+
 # PluviometroI2C\_Slave 
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
@@ -442,14 +442,41 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 - ####`MasterComunicationHandlerClass()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Costruttore della classe
+  - Variabili direttamente modificate:
+    - `action`;
+    - `requestType`;
+    - `buffer`;
+    - `MAXRAM`.
+
 - ####`void selectAction(byte _actionType)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che imposta il tipo di azione che deve essere programmata
+  - Parametri:
+    - `byte _actionType`: byte che rappresenta il tipo di azione che deve essere programmata.
+
 
 - ####`void prepareAction()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che controlla il valore di requestType e crea l'oggetto Action adeguato, così caricando in memoria le informazioni necessarie per rispondere alla richiesta effettuata dal Master. Prima di creare una nuova Action si assicura di eliminare quella precedente.
+  - Metodi usati:
+    - `MemoryHandler.newTimestamp()`;
+    - `MemoryHandler.memoryUsed()`;
+    - `MemoryHandler.getNewTimestamp()`;
+    - `MemoryHandler.getMemoryUsed()`;
+    - `MemoryHandler.eraseMemory()`;
+    - `sendBytes(byte *_bytes, int _howMany);`
+    - `sendInteger(int _integer);`
+  - Variabili direttamente modificate:
+    - `action`. 
+
+
 - ####`void executeAction()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che esegue il corpo dell'azione preparata in precedenza
 
  **Privati:**
 
