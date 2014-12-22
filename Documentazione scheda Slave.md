@@ -287,11 +287,25 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`void compressInformation(byte * _compressedValue, int * _array)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che trasforma le informazioni a 8byte del timestamp e le comprime in 6byte.
+  - Parametri:
+    - ` _compressedValue`(modificato all'interno del metodo): puntatore ad un array di byte nel quale verranno inseriti i valori compressi del timestamp;
+    - `_array`: array di interi nel quale sono presenti le informazioni non compresse del timestamp.
+
 - ####`void writeEEPROM(unsigned int,byte)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che scrive in memoria EEPROM un byte.
+  - Parametri:
+    - `unsigned int`: intero che specifica l'indirizzo di memoria;
+    - `byte`: byte da salvare in memoria.
+
 - ####`byte readEEPROM(unsigned int)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che ritorna un byte letto dalla memoria EEPROM
+  - Parametri:
+    - `unsigned int`: indirizzo da cui leggere.
 
 - ####`byte * getMemory(int _from,int _to)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
