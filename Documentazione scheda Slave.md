@@ -9,7 +9,7 @@
       - Pubblici
         - [[ MemoryHandlerClass() | Documentazione-scheda-Slave#memoryhandlerclass
         - [[ void storeTimestamp() | Documentazione-scheda-Slave#void-storetimestamp
-        - [[ int newTimestamp() | #int-newtimestamp ]]
+        - [[ int newTimestamp() | Documentazione-scheda-Slave#int-newtimestamp ]]
         - [[ byte* getNewTimestamp(bool _letUnread) | Documentazione-scheda-Slave#byte-getnewtimestampbool-_letunread
         - [[ byte* getNewTimestamp(int _from,int _howmany,bool _letUnread) | Documentazione-scheda-Slave#
         - [[ int memoryUsed() | Documentazione-scheda-Slave#
@@ -163,7 +163,7 @@ Costruttore della classe;
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
--  #####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
+- #####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
   - Parametri:
     - `bool _letUnread`:
