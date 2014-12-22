@@ -483,8 +483,19 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 - ####`void sendBytes(byte* _bytes,int _howMany)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che invia tramite protocollo I2C un array di byte.
+  
+  - Parametri:
+    - `byte* _bytes`: byte da inviare tramite protocollo I2C;
+    - `int _howMany`: intero che rappresenta il numero di byte che si desidera inviare.
+
 - ####`void sendInteger(int _integer)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che invia tramite protocollo I2C un intero.
+  - Parametri: 
+    - `int _integer`: intero da inviare tramite protocollo I2C.
+
 
 
 
