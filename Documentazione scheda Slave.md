@@ -1,5 +1,6 @@
 #Indice
 
+<spoiler>
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
 - [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler---mh ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
@@ -45,7 +46,7 @@
         - [[ void sendBytes(byte* _bytes,int _howMany) | Documentazione-scheda-Slave#void-sendbytesbyte-_bytesint-_howmany ]]
         - [[ void sendInteger(int _integer) | Documentazione-scheda-Slave#void-sendintegerint-_integer ]]
 
-
+</spoiler>
 # PluviometroI2C\_Slave 
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
