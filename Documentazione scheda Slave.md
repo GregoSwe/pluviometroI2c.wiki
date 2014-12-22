@@ -152,11 +152,13 @@ Costruttore della classe;
     - `writeEEPROM()`.
 
 - ####`int newTimestamp()` 
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
 - ####`byte* getNewTimestamp(bool _letUnread)`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
   Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
@@ -174,6 +176,7 @@ Costruttore della classe;
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
@@ -194,11 +197,13 @@ Costruttore della classe;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`int memoryUsed()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
   Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
 
 - ####`byte* getMemoryUsed()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
  Metodo che ritorna tutta la memoria utilizzata in memoria;
@@ -208,6 +213,7 @@ Costruttore della classe;
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte *getMemoryUsed(int _from,int _howMany)`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
     Metodo che ritorna un blocco di memoria
@@ -221,12 +227,15 @@ Costruttore della classe;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`void checkInterrupt()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
 - ####`void interrupt()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
 - ####`int eraseMemory()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
 \* Esempio:
 
@@ -235,6 +244,7 @@ Costruttore della classe;
     2° blocco -> [300];
 
 1200 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
+
 [[ torna su | Documentazione-scheda-Slave#]]
 
 **MemoryHandlerClass()**
