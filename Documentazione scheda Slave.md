@@ -1,19 +1,5 @@
 #Indice
 
-- [[ MasterComunicationHandler - MCH | MasterComunicationHandler#mastercomunicationhandler---mch ]]
- - [[ Attributi | MasterComunicationHandler#mch-attributi ]]
-    - [[ Descrizione Attributi | MasterComunicationHandler#mch-descrizione-degli-attributi]]
-  - [[ Metodi | MasterComunicationHandler#metodi ]]
-    - [[ Descrizione Metodi| MasterComunicationHandler#mch-descrizione-dei-metodi]]
-      - Pubblici
-        - [[ MasterComunicationHandlerClass() | MasterComunicationHandler#mastercomunicationhandlerclass]]
-        - [[ void selectAction(byte _actionType) | MasterComunicationHandler#void-selectactionbyte-_actiontype ]]
-        - [[ void prepareAction() | MasterComunicationHandler#void-prepareaction ]]
-        - [[ void executeAction() | MasterComunicationHandler#void-executeaction ]]
-      - Privati
-        - [[ void sendBytes(byte* _bytes,int _howMany) | MasterComunicationHandler#void-sendbytesbyte-_bytesint-_howmany ]]
-        - [[ void sendInteger(int _integer) | MasterComunicationHandler#void-sendintegerint-_integer ]]
-
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
 - [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler---mh ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
