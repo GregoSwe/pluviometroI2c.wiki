@@ -130,7 +130,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`MemoryHandlerClass()` 
 [[ torna su | Documentazione-scheda-Slave#]]
 
-Costruttore della classe;
+ Costruttore della classe;
   - Metodi usati:
     - `setCounters()`.
   - Variabili direttamente modificate:
@@ -226,6 +226,7 @@ Costruttore della classe;
 
 - ####`int eraseMemory()`
 [[ torna su | Documentazione-scheda-Slave#]]
+
 \* Esempio:
 
     1500byte da richiedere
