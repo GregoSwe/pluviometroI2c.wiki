@@ -145,7 +145,7 @@ Costruttore della classe;
     - `incrementCounters()`;
     - `writeEEPROM()`.
 
-- `int newTimestamp()` 
+- #####`int newTimestamp()` 
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
 - #####`byte* getNewTimestamp(bool _letUnread)`
