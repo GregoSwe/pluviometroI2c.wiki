@@ -114,7 +114,16 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 **Pubblici**
 
-`MemoryHandlerClass()` -> Costruttore della classe, nel quale viene chiamato `setCounters()` e inizializzate le variabili [ `MEMORYADD),RTCADD ,MAXMEMORY, MAXSTACK, currentPosition, timestampCount,   lastTimestampPosition` ]
+- `MemoryHandlerClass()` -> Costruttore della classe, nel quale viene chiamato `setCounters()` e inizializzate le variabili;
+  - Metodi usati:
+    - `setCounters()`.
+  - Variabili direttamente modificate:
+    -`MEMORYADD;
+    - RTCADD;
+    - MAXMEMORY;
+    - MAXSTACK.
+
+- `void storeTimestamp()` -> Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà 
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
