@@ -137,7 +137,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `MEMORYADD`;
     - `RTCADD`;
     - `MAXMEMORY`;
-    - `MAXSTACK`.
+    - `MAXSTACK`;
+    - `interrupted`
 
 - ####`void storeTimestamp()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
@@ -184,7 +185,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Metodi usati:
     - `updateCounter()`;
     - `getMemory()`.
-  - Variabili direttamente modificatate:
+  - Variabili direttamente modificate:
     - `timestampCount`;
     - `lastTimestampPosition`.
   - Varie:
@@ -221,11 +222,28 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`void checkInterrupt()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che controlla se c'è stata una interrupt che inizia il protocollo di salvataggio di un nuovo timestamp;
+  - Metodi usati:
+      - `storeTimestamp()`.
+
 - ####`void interrupt()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+  
+  Metodo che viene invocato nel momento in cui avviene una interruzione e viene cambiato il valore della variabile che rappresenta questo evento
+   - Variabili direttamente modificate:
+     - `interrupted`.
 
 - ####`int eraseMemory()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che cancella la memoria, ripristina i contatori a zero e ritorna il numero totale di byte cancellati.
+ - Metodi utilizzati:
+   - `writeEEPROM()`;
+   - `updateCounter()`.
+ - Variabili direttamente modificate:
+   - `currentPosition`;
+   - `lastTimestampPosition`;
+   - `timestampCount`.
 
 \* Esempio:
 
