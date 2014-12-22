@@ -128,7 +128,9 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 **Pubblici**
 
 - ####`MemoryHandlerClass()` 
+
 [[ torna su | Documentazione-scheda-Slave#]]
+
 Costruttore della classe;
   - Metodi usati:
     - `setCounters()`.
@@ -139,7 +141,9 @@ Costruttore della classe;
     - `MAXSTACK`.
 
 - ####`void storeTimestamp()`
+
 [[ torna su | Documentazione-scheda-Slave#]]
+
  Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
   - Metodi usati:
     - `ask_time()`;
@@ -149,10 +153,12 @@ Costruttore della classe;
 
 - ####`int newTimestamp()` 
 [[ torna su | Documentazione-scheda-Slave#]]
+
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
 - ####`byte* getNewTimestamp(bool _letUnread)`
 [[ torna su | Documentazione-scheda-Slave#]]
+
   Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
   - Parametri:
     - `bool _letUnread`:
@@ -169,6 +175,7 @@ Costruttore della classe;
 
 - ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
 [[ torna su | Documentazione-scheda-Slave#]]
+
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
   - Parametri:
     - `bool _letUnread`:
@@ -188,10 +195,12 @@ Costruttore della classe;
 
 - ####`int memoryUsed()`
 [[ torna su | Documentazione-scheda-Slave#]]
+
   Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
 
 - ####`byte* getMemoryUsed()`
 [[ torna su | Documentazione-scheda-Slave#]]
+
  Metodo che ritorna tutta la memoria utilizzata in memoria;
   - Metodi usati:
       - `getMemory()`.
@@ -200,6 +209,7 @@ Costruttore della classe;
 
 - ####`byte *getMemoryUsed(int _from,int _howMany)`
 [[ torna su | Documentazione-scheda-Slave#]]
+
     Metodo che ritorna un blocco di memoria
   - Parametri:
     - `int _from`: posizione in memoria da cui iniziare a prelevare i byte;
