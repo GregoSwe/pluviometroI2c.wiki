@@ -310,24 +310,61 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`byte * getMemory(int _from,int _to)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che ritorna un array di byte letti in memoria.
+  - Parametri:
+    - `int _from`: intero che identifica la posizione in memoria da cui iniziare a leggere;
+    - `int _to`: intero che identifica il punto in cui bisogna fermare la lettura.
+
 - ####`int incrementCounters()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori.
+  - Metodi usati:
+    - `updateCounter()`;
+  - Variabili direttamente modificate:
+    - `currentPosition`;
+    - `timestampCount`.
 
 - ####`byte decToBcd(byte _val)` 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che converte un valore da decimale in esadecimale
+
 - ####`byte bcdToDec(byte _val)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che converte un valore da esadecimale in decimale
 
 - ####`int getInfo(int _position, int _type)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che torna un l'informazione {giorno, mese, anno, ore, minuti, secondi, contatore} di un timestamp in una determinata posizione logica nella memoria EEPROM.
+  - Parametri:
+    - `int _position`: intero che rappresenta l'indirizzo della memoria che deve essere letto;
+    - `int _type`: intero che rappresenta il tipo di informazione che si intende recuperare
+  - Metodi usati:
+    - `readEEPROM()`;
+
 - ####`int getInfo(byte*_byteArray, int _type)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
+  Metodo che ritorna l'informazione {giorno, mese, anno, ore, minuti, secondi, contatore} desiderata di un timestamp passato come array.
+  - Parametri:
+    - `byte* _byteArray`: puntatore all'array di byte del timestamp di cui si intende conoscere l'informazione;
+    - `int _type`: intero che rappresenta il tipo di informazione che si intende recuperare
+  - Metodi usati:
+    - `readEEPROM()`:
 
 - ####`void updateCounter(int, int, int)`      
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
+  Metodo che modifica il valore di un contatore all'interno della memoria EEPROM del microcontrollore
+  - Parametri:
+    - `int`: intero rappresentante il vecchio valore della variabile;
+    - `int`: intero rappresentante il nuovo valore da salvare in memoria;
+    - `int`: intero rappresentate il tipo di contatore che si intende modificare.
+  - Varie:
+    - Questo metodo è ottimizzato per fare meno scritture in memoria possibili: il secondo byte utilizzato per rappresentare l'intero che identifica il contatore viene aggiornato in memoria una volta ogni 256.
 
 
 
