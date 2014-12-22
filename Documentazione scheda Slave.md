@@ -131,12 +131,44 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `writeEEPROM()`.
 
 - `int newTimestamp()` -> Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
+
 - `byte* getNewTimestamp(bool _letUnread)` -> Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
   - Parametri:
     - `bool _letUnread`:
       - `true`: mantiene i timestamp in memoria come non letti;
       - `false`: i timestamp ritornati verranno segnati come letti.
+  - Metodi usati:
+    - `updateCounter()`;
+    - `getMemory()`.
+  - Variabili direttamente modificatate:
+    - `timestampCount`;
+    - `lastTimestampPosition`.
+  - Varie:
+    - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
+-  byte* getNewTimestamp(int _from,int _howmany,bool _letUnread) -> Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
+  - Parametri:
+    - `bool _letUnread`:
+      - `true`: mantiene i timestamp in memoria come non letti;
+      - `false`: i timestamp ritornati verranno segnati come letti.
+    - `int _from`: posizione in memoria da cui iniziare a prelevare i timestamp non letti;
+    - `int _howMany`: intero che identifica il numero di timestamp da leggere dalla memoria.
+  - Metodi usati:
+    - `updateCounter()`;
+    - `getMemory()`.
+  - Variabili direttamente modificatate:
+    - `timestampCount`;
+    - `lastTimestampPosition`.
+  - Varie:
+    - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
+    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi.
+Esempio:
+
+   1500byte da richiedere
+   1° blocco -> [1200];
+   2° blocco -> [300];
+
+1200 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
