@@ -27,7 +27,7 @@
 
 # PluviometroI2C\_Slave 
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 Questo package ha lo scopo di raggruppare tutte le componenti software dedicate alla gestione della scheda Arduino collegata al pluviometro e all'interrogazione delle componenti hardware connesse tramite I2C : 
 *  Memoria  EEPROM 24LC256 da 32kb;
@@ -38,13 +38,13 @@ Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occup
 # Componenti software:
 ## [MemoryHandler - MH](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
 Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
 ## MH Attributi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 **Pubblici:**
 
@@ -64,7 +64,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
         
 ### MH Descrizione degli attributi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 **Pubblici**
 
@@ -88,7 +88,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 \** `posizione_fisica = posizione_logica \* numero_byte_per_timestamp` numero_byte_per_timestamp = 6. 
 ## Metodi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 **Pubblici:**    
 
@@ -128,7 +128,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 **Pubblici**
 
 - ####`MemoryHandlerClass()` 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
  Costruttore della classe;
   - Metodi usati:
@@ -140,7 +140,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `MAXSTACK`.
 
 - ####`void storeTimestamp()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
   - Metodi usati:
@@ -150,12 +150,12 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `writeEEPROM()`.
 
 - ####`int newTimestamp()` 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
 - ####`byte* getNewTimestamp(bool _letUnread)`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
   - Parametri:
@@ -172,7 +172,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
   - Parametri:
@@ -192,12 +192,12 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`int memoryUsed()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
 
 - ####`byte* getMemoryUsed()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna tutta la memoria utilizzata in memoria;
   - Metodi usati:
@@ -206,7 +206,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - ####`byte *getMemoryUsed(int _from,int _howMany)`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
     Metodo che ritorna un blocco di memoria
   - Parametri:
@@ -219,13 +219,13 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
 - ####`void checkInterrupt()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 - ####`void interrupt()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 - ####`int eraseMemory()`
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 \* Esempio:
 
@@ -235,7 +235,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 1200 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 **MemoryHandlerClass()**
 
@@ -246,20 +246,20 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 ## [MasterComunicationHandler - MCH](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 ## MCH Attributi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 ### MCH Descrizione degli attributi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 ## MCH Metodi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
 
 ### MCH Descrizione dei metodi
 
-[[ torna su | Documentazione-scheda-Slave#]]
+[[ torna su | Documentazione-scheda-Slave#indice]]
