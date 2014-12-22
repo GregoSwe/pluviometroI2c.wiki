@@ -161,15 +161,30 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `lastTimestampPosition`.
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
-    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi.
-Esempio:
+    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
-   1500byte da richiedere
-   1° blocco -> [1200];
-   2° blocco -> [300];
+- `int memoryUsed()` -> Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
+
+- `byte* getMemoryUsed()` -> Metodo che ritorna tutta la memoria utilizzata in memoria;
+  - Metodi usati:
+      - `getMemory()`.
+  - Varie:
+    - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
+
+- `byte *getMemoryUsed(int _from,int _howMany)` -> Metodo che ritorna un blocco di memoria
+  - Metodi usati:
+      - `getMemory()`.
+  - Varie:
+    - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`;
+    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
+
+\* Esempio:
+
+    1500byte da richiedere
+    1° blocco -> [1200];
+    2° blocco -> [300];
 
 1200 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
-
 [[ torna su | Documentazione-scheda-Slave#]]
 
 **MemoryHandlerClass()**
