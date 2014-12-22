@@ -7,17 +7,17 @@
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
       - Pubblici
-        - [[ MemoryHandlerClass() | Documentazione-scheda-Slave#memoryhandlerclass
-        - [[ void storeTimestamp() | Documentazione-scheda-Slave#void-storetimestamp
+        - [[ MemoryHandlerClass() | Documentazione-scheda-Slave#memoryhandlerclass ]]
+        - [[ void storeTimestamp() | Documentazione-scheda-Slave#void-storetimestamp ]]
         - [[ int newTimestamp() | Documentazione-scheda-Slave#int-newtimestamp ]]
-        - [[ byte* getNewTimestamp(bool _letUnread) | Documentazione-scheda-Slave#byte-getnewtimestampbool-_letunread
-        - [[ byte* getNewTimestamp(int _from,int _howmany,bool _letUnread) | Documentazione-scheda-Slave#
-        - [[ int memoryUsed() | Documentazione-scheda-Slave#
-        - [[ byte* getMemoryUsed() | Documentazione-scheda-Slave#
-        - [[ byte *getMemoryUsed(int _from,int _howMany) | Documentazione-scheda-Slave#
-        - [[ void checkInterrupt() | Documentazione-scheda-Slave#
-        - [[ void interrupt() | Documentazione-scheda-Slave#
-        - [[ int eraseMemory() | Documentazione-scheda-Slave#
+        - [[ byte* getNewTimestamp(bool _letUnread) | Documentazione-scheda-Slave#byte-getnewtimestampbool-_letunread ]]
+        - [[ byte* getNewTimestamp(int _from,int _howmany,bool _letUnread) | Documentazione-scheda-Slave#byte-getnewtimestampint-_fromint-_howmanybool-_letunread ]]
+        - [[ int memoryUsed() | Documentazione-scheda-Slave#int-memoryused ]]
+        - [[ byte* getMemoryUsed() | Documentazione-scheda-Slave#byte-getmemoryused ]]
+        - [[ byte *getMemoryUsed(int _from,int _howMany) | Documentazione-scheda-Slave#byte-getmemoryusedint-_fromint-_howmany ]]
+        - [[ void checkInterrupt() | Documentazione-scheda-Slave#void-checkinterrupt ]]
+        - [[ void interrupt() | Documentazione-scheda-Slave#void-interrupt ]]
+        - [[ int eraseMemory() | Documentazione-scheda-Slave#int-erasememory ]]
       - Privati
 - [[ MasterComunicationHandler - MCH | Documentazione-scheda-Slave#mastercomunicationhandler ]]
  - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
