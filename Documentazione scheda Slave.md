@@ -114,16 +114,29 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 **Pubblici**
 
-- `MemoryHandlerClass()` -> Costruttore della classe, nel quale viene chiamato `setCounters()` e inizializzate le variabili;
+- `MemoryHandlerClass()` -> Costruttore della classe;
   - Metodi usati:
     - `setCounters()`.
   - Variabili direttamente modificate:
-    -`MEMORYADD;
-    - RTCADD;
-    - MAXMEMORY;
-    - MAXSTACK.
+    - `MEMORYADD`;
+    - `RTCADD`;
+    - `MAXMEMORY`;
+    - `MAXSTACK`.
 
-- `void storeTimestamp()` -> Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà 
+- `void storeTimestamp()` -> Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
+  - Metodi usati:
+    - `ask_time()`;
+    - `compressInformation()`;
+    - `incrementCounters()`;
+    - `writeEEPROM()`.
+
+- `int newTimestamp()` -> Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
+- `byte* getNewTimestamp(bool _letUnread)` -> Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
+  - Parametri:
+    - `bool _letUnread`:
+      - `true`: mantiene i timestamp in memoria come non letti;
+      - `false`: i timestamp ritornati verranno segnati come letti.
+
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
