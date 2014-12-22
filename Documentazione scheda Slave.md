@@ -1,12 +1,12 @@
 #Indice
 
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
-- [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler ]]
+- [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
-- [[ MasterComunicationHandler | Documentazione-scheda-Slave#mastercomunicationhandler ]]
+- [[ MasterComunicationHandler MCH | Documentazione-scheda-Slave#mastercomunicationhandler ]]
  - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
