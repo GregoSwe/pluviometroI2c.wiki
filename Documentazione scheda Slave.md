@@ -1,7 +1,7 @@
 #Indice
 
 [[ Componenti Software | Documentazione-scheda-Slave#componenti-software ]]
-- [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler ]]
+- [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler---mh ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
@@ -31,7 +31,7 @@
         - [[ int getInfo(int _position, int _type) | Documentazione-scheda-Slave#int-getinfoint-_position-int-_type]]
         - [[ int getInfo(byte*_byteArray, int _type) | Documentazione-scheda-Slave#int-getinfobyte_bytearray-int-_type]]
         - [[ void updateCounter(int, int, int) | Documentazione-scheda-Slave#void-updatecounterint-int-int]]
-- [[ MasterComunicationHandler - MCH | Documentazione-scheda-Slave#mastercomunicationhandler ]]
+- [[ MasterComunicationHandler - MCH | Documentazione-scheda-Slave#mastercomunicationhandler---mch ]]
  - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
