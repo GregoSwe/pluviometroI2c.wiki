@@ -152,7 +152,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
       - `true`: mantiene i timestamp in memoria come non letti;
       - `false`: i timestamp ritornati verranno segnati come letti.
     - `int _from`: posizione in memoria da cui iniziare a prelevare i timestamp non letti;
-    - `int _howMany`: intero che identifica il numero di timestamp da leggere dalla memoria.
+    - `int _howMany`: intero che identifica il numero di byte da leggere dalla memoria.
   - Metodi usati:
     - `updateCounter()`;
     - `getMemory()`.
@@ -172,6 +172,9 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
 - `byte *getMemoryUsed(int _from,int _howMany)` -> Metodo che ritorna un blocco di memoria
+  - Parametri:
+    - `int _from`: posizione in memoria da cui iniziare a prelevare i byte;
+    - `int _howMany`: intero che identifica il numero di byte da leggere dalla memoria.
   - Metodi usati:
       - `getMemory()`.
   - Varie:
