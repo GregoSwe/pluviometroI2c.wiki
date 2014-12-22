@@ -375,9 +375,30 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 ## MCH Attributi
 
+**Pubblici:**
+
+
+**Privati:**
+
+    private:
+        byte requestType;
+        AbstractAction* action;
+        unsigned int buffer;
+        unsigned int MAXRAM;
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
 ### MCH Descrizione degli attributi
+
+**Pubblici:**
+
+
+**Privati:**
+
+- `byte requestType` -> byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler, di default è settata a 255 che identifica la mancanza di azioni da effettuare. Questo valore è stato scelto appositamente poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1, così nel caso di un problema di comunicazione non verrà preparata alcun tipo di azione;
+- `AbstractAction* action` -> puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
+- `unsigned int buffer` -> intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
+- `unsigned int MAXRAM` -> itero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
