@@ -6,7 +6,7 @@
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
-- [[ MasterComunicationHandler MCH | Documentazione-scheda-Slave#mastercomunicationhandler ]]
+- [[ MasterComunicationHandler - MCH | Documentazione-scheda-Slave#mastercomunicationhandler ]]
  - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
@@ -23,7 +23,7 @@ Questo package ha lo scopo di raggruppare tutte le componenti software dedicate 
 Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occupato in memoria]] dalle informazioni da salvare e un protocollo di interrogazione I2C per il trasferimento dei dati sempre attraverso protocollo I2C.
 
 # Componenti software:
-## [MemoryHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
+## [MemoryHandler - MH](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
@@ -121,7 +121,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 
 
-## [MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
+## [MasterComunicationHandler - MCH](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
 
 [[ torna su | Documentazione-scheda-Slave#]]
 
