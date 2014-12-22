@@ -150,7 +150,7 @@ Costruttore della classe;
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
--  #####byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)
+-  #####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
  Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
   - Parametri:
     - `bool _letUnread`:
@@ -189,6 +189,11 @@ Costruttore della classe;
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
+- #####`void checkInterrupt()`
+
+- #####`void interrupt()`
+
+- #####`int eraseMemory()`
 \* Esempio:
 
     1500byte da richiedere
