@@ -250,12 +250,12 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
   Metodo che cancella la memoria, ripristina i contatori a zero e ritorna il numero totale di byte cancellati.
  - Metodi utilizzati:
-   - `writeEEPROM()`;
-   - `updateCounter()`.
+    - `writeEEPROM()`;
+    - `updateCounter()`.
  - Variabili direttamente modificate:
-   - `currentPosition`;
-   - `lastTimestampPosition`;
-   - `timestampCount`.
+    - `currentPosition`;
+    - `lastTimestampPosition`;
+    - `timestampCount`.
 
 \* Esempio:
 
