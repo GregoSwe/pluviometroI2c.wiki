@@ -9,7 +9,7 @@
       - Pubblici
         - [[ MemoryHandlerClass() | Documentazione-scheda-Slave#memoryhandlerclass
         - [[ void storeTimestamp() | Documentazione-scheda-Slave#void-storetimestamp
-        - [[ int newTimestamp() | Documentazione-scheda-Slave#byte-getnewtimestampbool-_letunread
+        - [[ int newTimestamp() | #int-newtimestamp ]]
         - [[ byte* getNewTimestamp(bool _letUnread) | Documentazione-scheda-Slave#byte-getnewtimestampbool-_letunread
         - [[ byte* getNewTimestamp(int _from,int _howmany,bool _letUnread) | Documentazione-scheda-Slave#
         - [[ int memoryUsed() | Documentazione-scheda-Slave#
