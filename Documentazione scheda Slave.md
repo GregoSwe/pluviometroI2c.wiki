@@ -36,6 +36,15 @@
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
   - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mch-descrizione-dei-metodi]]
+      - Pubblici
+        - [[ | ]]
+        - [[ | ]]
+        - [[ | ]]
+        - [[ | ]]
+      - Privati
+        - [[ | ]]
+        - [[ | ]]
+
 
 # PluviometroI2C\_Slave 
 
@@ -376,7 +385,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 Componente software dedicato alla comunicazione I2C con la scheda Master attraverso un protocollo di istruzioni che prevedono prima la ricezione di un byte con il quale viene deciso il tipo di azione da effettuare e il caricamento in RAM delle varie variabili da inviare e poi su richiesta della scheda Master, i valori precedentemente richiesti vengono inviati.
 Ogni allocazione di memoria nello HEAP viene liberato al momento opportuno.
 
-Questo componente software ha un riferimento a [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler---mh ]]
+Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler---mh ]]
 
 ## MCH Attributi
 
@@ -409,8 +418,46 @@ Questo componente software ha un riferimento a [[ MemoryHandler | Documentazione
 
 ## MCH Metodi
 
+**Pubblici:**
+
+    public:
+        MasterComunicationHandlerClass();
+        void selectAction(byte _actionType);
+        void prepareAction();
+        void executeAction();
+
+**Privati:**
+
+    private:
+        void sendBytes(byte* _bytes,int _howMany);
+        void sendInteger(int _integer);
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
 ### MCH Descrizione dei metodi
+
+**Pubblici**
+
+- ####`MasterComunicationHandlerClass()`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####`void selectAction(byte _actionType)`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####`void prepareAction()`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####`void executeAction()`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+ **Privati:**
+
+- ####`void sendBytes(byte* _bytes,int _howMany)`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+- ####`void sendInteger(int _integer)`
+[[ torna su | Documentazione-scheda-Slave#indice]]
+
+
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
