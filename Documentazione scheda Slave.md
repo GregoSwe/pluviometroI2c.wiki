@@ -4,7 +4,7 @@
 - [[ MemoryHandler - MH | Documentazione-scheda-Slave#memoryhandler---mh ]]
   - [[ Attributi | Documentazione-scheda-Slave#mh-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mh-descrizione-degli-attributi]]
-  - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
+  - [[ Metodi | Documentazione-scheda-Slave#mh-metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mh-descrizione-dei-metodi]]
       - Pubblici
         - [[ MemoryHandlerClass() | Documentazione-scheda-Slave#memoryhandlerclass ]]
@@ -107,7 +107,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
 \** `posizione_fisica = posizione_logica \* numero_byte_per_timestamp` numero_byte_per_timestamp = 6. 
-## Metodi
+##MH Metodi
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
