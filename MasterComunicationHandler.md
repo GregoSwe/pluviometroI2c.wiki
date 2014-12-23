@@ -4,7 +4,7 @@
 - [[ MasterComunicationHandler - MCH | MasterComunicationHandler#mastercomunicationhandler---mch ]]
  - [[ Attributi | MasterComunicationHandler#mch-attributi ]]
     - [[ Descrizione Attributi | MasterComunicationHandler#mch-descrizione-degli-attributi]]
-  - [[ Metodi | MasterComunicationHandler#metodi ]]
+  - [[ Metodi | MasterComunicationHandler#mch-metodi ]]
     - [[ Descrizione Metodi| MasterComunicationHandler#mch-descrizione-dei-metodi]]
       - Pubblici
         - [[ MasterComunicationHandlerClass() | MasterComunicationHandler#mastercomunicationhandlerclass]]
