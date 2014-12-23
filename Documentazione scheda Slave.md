@@ -34,7 +34,7 @@
 - [[ MasterComunicationHandler - MCH | Documentazione-scheda-Slave#mastercomunicationhandler---mch ]]
  - [[ Attributi | Documentazione-scheda-Slave#mch-attributi ]]
     - [[ Descrizione Attributi | Documentazione-scheda-Slave#mch-descrizione-degli-attributi]]
-  - [[ Metodi | Documentazione-scheda-Slave#metodi ]]
+  - [[ Metodi | Documentazione-scheda-Slave#mch-metodi ]]
     - [[ Descrizione Metodi| Documentazione-scheda-Slave#mch-descrizione-dei-metodi]]
       - Pubblici
         - [[ MasterComunicationHandlerClass() | Documentazione-scheda-Slave#mastercomunicationhandlerclass]]
