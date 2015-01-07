@@ -319,7 +319,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`byte * getMemory(int _from,int _to)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-  Metodo che ritorna un array di byte letti in memoria.
+  Metodo che ritorna un array di byte letti in memoria. Se _from è maggiore di _to significa che c'è stato un reset della memoria, quindi verrà ritornata la memoria da [_from,MAXMEMORY] a [0,_to].
   - Parametri:
     - `int _from`: intero che identifica la posizione in memoria da cui iniziare a leggere;
     - `int _to`: intero che identifica il punto in cui bisogna fermare la lettura.
@@ -327,7 +327,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`int incrementCounters()`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-  Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori.
+  Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori. Se si ha raggiunto il limite massimo di timestamp salvabili nella memoria il contatore (`currentPosition`) viene riportato a zero.
   - Metodi usati:
     - `updateCounter()`;
   - Variabili direttamente modificate:
