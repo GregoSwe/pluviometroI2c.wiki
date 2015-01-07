@@ -1,10 +1,10 @@
 #Indice
 
-
+[[ Componenti Software | MemoryHandler#componenti-software ]]
 - [[ MemoryHandler - MH | MemoryHandler#memoryhandler---mh ]]
   - [[ Attributi | MemoryHandler#mh-attributi ]]
     - [[ Descrizione Attributi | MemoryHandler#mh-descrizione-degli-attributi]]
-  - [[ Metodi | MemoryHandler#metodi ]]
+  - [[ Metodi | MemoryHandler#mh-metodi ]]
     - [[ Descrizione Metodi| MemoryHandler#mh-descrizione-dei-metodi]]
       - Pubblici
         - [[ MemoryHandlerClass() | MemoryHandler#memoryhandlerclass ]]
@@ -31,7 +31,19 @@
         - [[ int getInfo(int _position, int _type) | MemoryHandler#int-getinfoint-_position-int-_type]]
         - [[ int getInfo(byte*_byteArray, int _type) | MemoryHandler#int-getinfobyte_bytearray-int-_type]]
         - [[ void updateCounter(int, int, int) | MemoryHandler#void-updatecounterint-int-int]]
-
+- [[ MasterComunicationHandler - MCH | MemoryHandler#mastercomunicationhandler---mch ]]
+ - [[ Attributi | MemoryHandler#mch-attributi ]]
+    - [[ Descrizione Attributi | MemoryHandler#mch-descrizione-degli-attributi]]
+  - [[ Metodi | MemoryHandler#mch-metodi ]]
+    - [[ Descrizione Metodi| MemoryHandler#mch-descrizione-dei-metodi]]
+      - Pubblici
+        - [[ MasterComunicationHandlerClass() | MemoryHandler#mastercomunicationhandlerclass]]
+        - [[ void selectAction(byte _actionType) | MemoryHandler#void-selectactionbyte-_actiontype ]]
+        - [[ void prepareAction() | MemoryHandler#void-prepareaction ]]
+        - [[ void executeAction() | MemoryHandler#void-executeaction ]]
+      - Privati
+        - [[ void sendBytes(byte* _bytes,int _howMany) | MemoryHandler#void-sendbytesbyte-_bytesint-_howmany ]]
+        - [[ void sendInteger(int _integer) | MemoryHandler#void-sendintegerint-_integer ]]
 
 
 # PluviometroI2C\_Slave 
@@ -95,7 +107,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
 \** `posizione_fisica = posizione_logica \* numero_byte_per_timestamp` numero_byte_per_timestamp = 6. 
-## Metodi
+##MH Metodi
 
 [[ torna su | MemoryHandler#indice]]
 
@@ -307,7 +319,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`byte * getMemory(int _from,int _to)`
 [[ torna su | MemoryHandler#indice]]
 
-  Metodo che ritorna un array di byte letti in memoria.
+  Metodo che ritorna un array di byte letti in memoria. Se _from è maggiore di _to significa che c'è stato un reset della memoria, quindi verrà ritornata la memoria da [_from,MAXMEMORY] a [0,_to].
   - Parametri:
     - `int _from`: intero che identifica la posizione in memoria da cui iniziare a leggere;
     - `int _to`: intero che identifica il punto in cui bisogna fermare la lettura.
@@ -315,7 +327,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`int incrementCounters()`
 [[ torna su | MemoryHandler#indice]]
 
-  Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori.
+  Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori. Se si ha raggiunto il limite massimo di timestamp salvabili nella memoria il contatore (`currentPosition`) viene riportato a zero.
   - Metodi usati:
     - `updateCounter()`;
   - Variabili direttamente modificate:
@@ -362,3 +374,128 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `int`: intero rappresentate il tipo di contatore che si intende modificare.
   - Varie:
     - Questo metodo è ottimizzato per fare meno scritture in memoria possibili: il secondo byte utilizzato per rappresentare l'intero che identifica il contatore viene aggiornato in memoria una volta ogni 256.
+
+
+
+
+## [MasterComunicationHandler - MCH](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
+
+[[ torna su | MemoryHandler#indice]]
+
+Componente software dedicato alla comunicazione I2C con la scheda Master attraverso un protocollo di istruzioni che prevedono prima la ricezione di un byte con il quale viene deciso il tipo di azione da effettuare e il caricamento in RAM delle varie variabili da inviare e poi su richiesta della scheda Master, i valori precedentemente richiesti vengono inviati.
+Ogni allocazione di memoria nello HEAP viene liberato al momento opportuno.
+
+Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | MemoryHandler#memoryhandler---mh ]]
+
+## MCH Attributi
+
+**Pubblici:**
+
+
+**Privati:**
+
+    private:
+        byte requestType;
+        AbstractAction* action;
+        unsigned int buffer;
+        unsigned int MAXRAM;
+
+[[ torna su | MemoryHandler#indice]]
+
+### MCH Descrizione degli attributi
+
+**Pubblici:**
+
+
+**Privati:**
+
+- `byte requestType` -> byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler, di default è settata a 255 che identifica la mancanza di azioni da effettuare. Questo valore è stato scelto appositamente poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1, così nel caso di un problema di comunicazione non verrà preparata alcun tipo di azione;
+- `AbstractAction* action` -> puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
+- `unsigned int buffer` -> intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
+- `unsigned int MAXRAM` -> itero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
+
+[[ torna su | MemoryHandler#indice]]
+
+## MCH Metodi
+
+**Pubblici:**
+
+    public:
+        MasterComunicationHandlerClass();
+        void selectAction(byte _actionType);
+        void prepareAction();
+        void executeAction();
+
+**Privati:**
+
+    private:
+        void sendBytes(byte* _bytes,int _howMany);
+        void sendInteger(int _integer);
+
+[[ torna su | MemoryHandler#indice]]
+
+### MCH Descrizione dei metodi
+
+**Pubblici**
+
+- ####`MasterComunicationHandlerClass()`
+[[ torna su | MemoryHandler#indice]]
+
+  Costruttore della classe
+  - Variabili direttamente modificate:
+    - `action`;
+    - `requestType`;
+    - `buffer`;
+    - `MAXRAM`.
+
+- ####`void selectAction(byte _actionType)`
+[[ torna su | MemoryHandler#indice]]
+
+  Metodo che imposta il tipo di azione che deve essere programmata
+  - Parametri:
+    - `byte _actionType`: byte che rappresenta il tipo di azione che deve essere programmata.
+
+
+- ####`void prepareAction()`
+[[ torna su | MemoryHandler#indice]]
+
+  Metodo che controlla il valore di requestType e crea l'oggetto Action adeguato, così caricando in memoria le informazioni necessarie per rispondere alla richiesta effettuata dal Master. Prima di creare una nuova Action si assicura di eliminare quella precedente.
+  - Metodi usati:
+    - `MemoryHandler.newTimestamp()`;
+    - `MemoryHandler.memoryUsed()`;
+    - `MemoryHandler.getNewTimestamp()`;
+    - `MemoryHandler.getMemoryUsed()`;
+    - `MemoryHandler.eraseMemory()`;
+    - `sendBytes(byte *_bytes, int _howMany);`
+    - `sendInteger(int _integer);`
+  - Variabili direttamente modificate:
+    - `action`. 
+
+
+- ####`void executeAction()`
+[[ torna su | MemoryHandler#indice]]
+
+  Metodo che esegue il corpo dell'azione preparata in precedenza
+
+ **Privati:**
+
+- ####`void sendBytes(byte* _bytes,int _howMany)`
+[[ torna su | MemoryHandler#indice]]
+
+  Metodo che invia tramite protocollo I2C un array di byte.
+  
+  - Parametri:
+    - `byte* _bytes`: byte da inviare tramite protocollo I2C;
+    - `int _howMany`: intero che rappresenta il numero di byte che si desidera inviare.
+
+- ####`void sendInteger(int _integer)`
+[[ torna su | MemoryHandler#indice]]
+
+  Metodo che invia tramite protocollo I2C un intero.
+  - Parametri: 
+    - `int _integer`: intero da inviare tramite protocollo I2C.
+
+
+
+
+[[ torna su | MemoryHandler#indice]]
