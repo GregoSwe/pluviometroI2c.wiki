@@ -9,6 +9,7 @@ Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.i
 - Memoria EEPROM 24LC256 da 32kb;
 - Tiny RTC.
 
+![Schema connessioni ](https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/pluvi_bb.png)
 ********************************
 ###Librerie utilizzate:
 
