@@ -68,6 +68,12 @@ Privati:
 
 ### SIC Descrizione Attributi 
 
+Pubblici:
+
+Privati:
+
+- `SlaveComuncationHandler SCH` -> 
+
 [[ torna su | Documentazione-libreria-Master#indice]]
 
 ### SIC Metodi
