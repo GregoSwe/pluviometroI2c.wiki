@@ -176,7 +176,7 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 **Pubblici:**
 
     public:
-        SlaveComunicationHandler();
+    SlaveComunicationHandler();
     int requireNewTimestamp(byte _slaveAddress);
     int requireUsedMemory(byte _slaveAddress);
     int requireDeleteMemory(byte _slaveAddress);
@@ -186,9 +186,9 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 **Privati:**
 
     private:
-            void prepareSlaveRequest(byte _slaveAddress, byte _requestType);
-            byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes);
-            int requireInteger(byte _slaveAddress, byte _requestType);
+        void prepareSlaveRequest(byte _slaveAddress, byte _requestType);
+        byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes);
+        int requireInteger(byte _slaveAddress, byte _requestType);
 
 
 ### SCH Descrizione Metodi
