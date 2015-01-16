@@ -8,7 +8,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
 [[Componenti Software | Documentazione-libreria-Master#componenti-software]]
 - [[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
-   - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
+    - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
 
 #Componenti Software
 
