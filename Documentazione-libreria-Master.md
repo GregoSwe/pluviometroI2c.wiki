@@ -176,12 +176,12 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 **Pubblici:**
 
     public:
-    SlaveComunicationHandler();
-    int requireNewTimestamp(byte _slaveAddress);
-    int requireUsedMemory(byte _slaveAddress);
-    int requireDeleteMemory(byte _slaveAddress);
-    byte* getNewTimestamp(byte _slaveAddress, bool _letUnread);
-    byte* getUsedMemory(byte _slaveAddress);
+        SlaveComunicationHandler();
+        int requireNewTimestamp(byte _slaveAddress);
+        int requireUsedMemory(byte _slaveAddress);
+        int requireDeleteMemory(byte _slaveAddress);
+        byte* getNewTimestamp(byte _slaveAddress, bool _letUnread);
+        byte* getUsedMemory(byte _slaveAddress);
 
 **Privati:**
 
