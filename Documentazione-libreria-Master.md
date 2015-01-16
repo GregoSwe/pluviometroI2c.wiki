@@ -111,6 +111,37 @@ Costruttore della classe;
 - Variabili direttamente modificate:
   - `byte slaveAddress;`
 
+#### `TimestampContainer requireTimestamp`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna un oggetto di tipo `TimestampContainer` contenente tutti i nuovi timestamp salvati dalla scheda Slave.
+
+- Metodi utilizzati:
+  - `SCH.requireNewTimestamp(slaveAddress)` -> ritorna il numero di byte di nuovi timestamp presenti in memoria;
+  - `SCH.getNewTimestamp(slaveAddress,false)` -> ritorna i byte dei timestamp compressi;
+   
+
+#### `int resetMemory()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+
+Metodo che richiede alla scheda Slave connessa al pluviometro di cancellare la memoria all'interno della memoria EEPROM esterna e di ripristinare i contatori, infine ritorna il numero di byte che sono stati cancellati.
+
+- Metodi utilizzati:
+  - `SCH.requireDeleteMemory(slaveAddress)`; -> metodo che ritorna il numero di byte cancellati e richiede alla scheda Slave di cancellare la memoria.
+
+
+#### `int newTimestamp()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Slave ancora da leggere.
+
+- Metodi utilizzati:
+  - `SCH.requireNewTimestamp(slaveAddress)` -> ritorna il numero di byte di nuovi timestamp presenti in memoria;
+
 ## SlaveComunicationHandler - SCH
 ### SCH Attributi
 ### SCH Descrizione Attributi
