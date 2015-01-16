@@ -9,6 +9,24 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
 - [[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
+  - [[Metodi | Documentazione-libreria-Master#sic-metodi]]
+    - [[Descrizione Metodi | Documentazione-libreria-Master#sic-descrizione-metodi]]
+      - Pubblici
+      - Privati
+- [[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]
+  - [[Attributi | Documentazione-libreria-Master#sch-attributi]]
+    - [[Descrizione Attributi | Documentazione-libreria-Master#sch-descrizione-attributi]]
+  - [[Metodi | Documentazione-libreria-Master#sch-metodi]]
+    - [[Descrizione Metodi | Documentazione-libreria-Master#sch-descrizione-metodi]]
+      - Pubblici
+      - Privati
+- [[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]
+  - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
+    - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
+  - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
+    - [[Descrizione Metodi | Documentazione-libreria-Master#tsc-descrizione-metodi]]
+      - Pubblici
+      - Privati
 
 #Componenti Software
 
