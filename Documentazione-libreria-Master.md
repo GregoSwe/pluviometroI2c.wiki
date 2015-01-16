@@ -143,7 +143,24 @@ Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Sl
   - `SCH.requireNewTimestamp(slaveAddress)` -> ritorna il numero di byte di nuovi timestamp presenti in memoria;
 
 ## SlaveComunicationHandler - SCH
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Componente software adibita alla comunicazione con la scheda Slave connessa al pluviometro tramite protocollo I2C.
+
 ### SCH Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+    public:
+
+**Privati:**
+
+    private:
+        byte BYTERATE;
+
 ### SCH Descrizione Attributi
 ### SCH Metodi
 ### SCH Descrizione Metodi
