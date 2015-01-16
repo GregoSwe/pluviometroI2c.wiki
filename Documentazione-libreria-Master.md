@@ -54,11 +54,11 @@ Classe principale della libreria, che permette di interfacciarsi con la scheda S
 
 ### SIC Attributi
 
-Pubblici:
+**Pubblici:**
 
     public:
         
-Privati:
+**Privati:**
 
     private:
         SlaveComunicationHandler SCH;
