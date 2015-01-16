@@ -94,10 +94,17 @@ Pubblici:
 Private:
 
     private:
-
-        
+    
 
 ### SIC Descrizione Metodi
+
+Pubblici:
+
+##### `SlaveInterfaceClass(byte _slaveAddress)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+
 
 ## SlaveComunicationHandler - SCH
 ### SCH Attributi
