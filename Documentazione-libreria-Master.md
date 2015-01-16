@@ -100,11 +100,16 @@ Private:
 
 Pubblici:
 
-##### `SlaveInterfaceClass(byte _slaveAddress)`
+#### `SlaveInterfaceClass(byte _slaveAddress)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+Costruttore della classe;
 
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave connessa al pluviometro;
+- Variabili direttamente modificate:
+  - `byte slaveAddress;`
 
 ## SlaveComunicationHandler - SCH
 ### SCH Attributi
