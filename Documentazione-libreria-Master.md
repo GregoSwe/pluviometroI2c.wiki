@@ -162,7 +162,35 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
         byte BYTERATE;
 
 ### SCH Descrizione Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Privati:**
+
+- `byte BYTERATE` -> corrisponde al numero di byte da inviare al massimo nel bus I2C.
+
 ### SCH Metodi
+
+**Pubblici:**
+
+    public:
+        SlaveComunicationHandler();
+    int requireNewTimestamp(byte _slaveAddress);
+    int requireUsedMemory(byte _slaveAddress);
+    int requireDeleteMemory(byte _slaveAddress);
+    byte* getNewTimestamp(byte _slaveAddress, bool _letUnread);
+    byte* getUsedMemory(byte _slaveAddress);
+
+**Privati:**
+
+    private:
+            void prepareSlaveRequest(byte _slaveAddress, byte _requestType);
+            byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes);
+            int requireInteger(byte _slaveAddress, byte _requestType);
+
+
 ### SCH Descrizione Metodi
 
 ## TimestampContainer - TsC
