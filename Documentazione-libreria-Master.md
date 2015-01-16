@@ -50,7 +50,19 @@ Di seguito vengono elencate le componenti software che compongono la libreria, i
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+Classe principale della libreria, che permette di interfacciarsi con la scheda Slave connessa al pluviometro tramite i suoi metodi pubblici.
+
 ### SIC Attributi
+
+Pubblici:
+
+    public:
+        
+Privati:
+
+    private:
+        SlaveComunicationHandler SCH;
+        byte slaveAddress;
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
