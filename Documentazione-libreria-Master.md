@@ -10,7 +10,9 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
    - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
 
+#Componenti Software
 
+Di seguito vengono elencate le componenti software che compongono la libreria, i loro attributi e metodi con relative descrizioni.
 
 ## SlaveInterfaceClass - SIC
 
