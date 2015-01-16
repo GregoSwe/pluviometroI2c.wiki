@@ -64,19 +64,39 @@ Classe principale della libreria, che permette di interfacciarsi con la scheda S
         SlaveComunicationHandler SCH;
         byte slaveAddress;
 
-[[ torna su | Documentazione-libreria-Master#indice]]
+
 
 ### SIC Descrizione Attributi 
+
+[[ torna su | Documentazione-libreria-Master#indice]]
 
 Pubblici:
 
 Privati:
 
-- `SlaveComuncationHandler SCH` -> 
+- `SlaveComuncationHandler SCH` -> Riferimento alla classe SlaveComunicationHandler, componente per l'interfaccia con la scheda Slave tramite protocollo I2C.
+- `byte slaveAddress` -> indirizzo della scheda Slave indispensabile per l'utilizzo della libreria Wire
+
+
+### SIC Metodi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-### SIC Metodi
+Pubblici:
+
+    public:
+        SlaveInterfaceClass(byte _slaveAddress);
+        TimestampContainer requireTimestamp();
+        int resetMemory();
+        int newTimestamp();
+        void setSlaveAddress(byte _newAdd);
+
+Private:
+
+    private:
+
+        
+
 ### SIC Descrizione Metodi
 
 ## SlaveComunicationHandler - SCH
