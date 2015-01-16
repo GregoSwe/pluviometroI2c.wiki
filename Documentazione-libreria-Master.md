@@ -10,3 +10,16 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
    - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
 
+
+
+## SlaveInterfaceClass - SIC
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+### SIC Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+### SIC Descrizione Attributi 
+
+[[ torna su | Documentazione-libreria-Master#indice]]
