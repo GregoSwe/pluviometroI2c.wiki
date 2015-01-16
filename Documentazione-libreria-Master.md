@@ -111,7 +111,7 @@ Costruttore della classe;
 - Variabili direttamente modificate:
   - `byte slaveAddress;`
 
-#### `TimestampContainer requireTimestamp`
+#### `TimestampContainer requireTimestamp()`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
