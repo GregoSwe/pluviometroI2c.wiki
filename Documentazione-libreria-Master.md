@@ -193,6 +193,33 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 
 ### SCH Descrizione Metodi
 
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+
+#### `SlaveComunicationHandler()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Costruttore della classe
+
+- Parametri direttamente modificati:
+  - `byte BYTERATE`: viene impostato a 30 di default, in quanto 32 è il limite fisico, portato a 30 per poter inviare facilmente 5 timestamp alla volta da 6 byte ciascuno.
+
+#### `int requireNewTimestamp(byte _slaveAddress)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Slave connessa al pluviometro ancora da leggere.
+
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave da interrogare
+- Metodi utilizzati:
+  - `requireInteger(_slaveAddress,0)`: metodo che richiede tramite protocollo I2C il numero di timestamp presenti nella memoria che devono ancora essere letti.
+
+
+
+
+
 ## TimestampContainer - TsC
 ### TsC Attributi
 ### TsC Descrizione Attributi
