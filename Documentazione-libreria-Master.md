@@ -200,6 +200,8 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+**Pubblici:**
+
 Costruttore della classe
 
 - Parametri direttamente modificati:
@@ -216,7 +218,7 @@ Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Sl
 - Metodi utilizzati:
   - `requireInteger(_slaveAddress,0)`: metodo che richiede tramite protocollo I2C il numero di timestamp presenti nella memoria che devono ancora essere letti.
 
-
+**Privati:**
 
 
 
