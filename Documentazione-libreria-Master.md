@@ -434,10 +434,55 @@ Distruttore della classe che si preoccupa di cancellare timestampArray tramite l
   - `Timestamp* timestampArray`: viene effettuata la `delete[]` dell'intero array.
 
 ## Timestamp - Ts
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Classe adibita alla rappresentazione in chiaro delle informazioni costituenti un timestamp : giorno, mese, anno, ora, minuti, secondi e contatore.
+Questa classe rende semplice l'utilizzo di queste informazioni
+
 ### Ts Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Privati:**
+
+    private:
+        byte _day;
+        byte _month;
+        int _year;
+        byte _hour;
+        byte _minute;
+        byte _second;
+        int _counter;
+
 ### Ts Descrizione Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
 ### Ts Metodi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+    public:
+     Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c);
+     Timestamp();
+     byte day();
+     byte month();
+     int year();
+     byte hour();
+     byte minute();
+     byte second();
+     int counter();
+
+**Privati:**
+
 ### Ts Descrizione Metodi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
 
 ## Converter - Cnv
 ### Cnv Attributi
