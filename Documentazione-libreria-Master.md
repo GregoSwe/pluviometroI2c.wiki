@@ -332,6 +332,8 @@ Metodo che ritorna un intero richiesto tramite protocollo I2C alla scheda Slave 
 
 Classe adibita per convertire i byte compressi contenenti le informazioni dei timestamp, ricevuti tramite protocollo I2C dalla scheda Slave,in un formato più facilmente utilizzabile. Oltre a convertire i byte, questa classe è progettate per funzionare da collezione di oggetti di tipo [[ Timestamp | Documentazione-libreria-Master#timestamp---ts]] e fornire un'interfaccia per potervi accedere.
 
+**Ereditarietà:** questa classe è sottoclasse della classe [[Converter | Documentazione-libreria-Master#converter---cnv]] 
+
 ### TsC Attributi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
