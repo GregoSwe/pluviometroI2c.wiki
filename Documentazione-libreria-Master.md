@@ -12,6 +12,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Metodi | Documentazione-libreria-Master#sic-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#sic-descrizione-metodi]]
       - Pubblici
+        - [[SlaveIntefaceClass(byte _slaveAddress) | Documentazione-libreria-Master#slaveinterfaceclassbyte-_slaveaddress]]
       - Privati
 - [[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]
   - [[Attributi | Documentazione-libreria-Master#sch-attributi]]
