@@ -360,7 +360,7 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
     Timestamp value(int i);
     Timestamp &get(int i);
     int size();
-   ~TimestampContainer();
+    ~TimestampContainer();
 
 **Privati:**
 
