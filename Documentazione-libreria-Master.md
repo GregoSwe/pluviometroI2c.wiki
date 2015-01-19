@@ -347,8 +347,22 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+- `Timestamp * timestampArray` -> puntatore all'array di Timestamp che verrà creato a seconda del numero di byte compressi che l'oggetto della classe riceverà nel costruttore. Ogni 6 byte (numero di byte per un timestamp), verrà creato un oggetto di tipo Timestamp con le informazioni decodificate nel formato corretto.
+- `int sizeOf` -> intero che rappresenta il numero dei Timestamp che si trovano in `timestampArray`
 
 ### TsC Metodi
+
+**Pubblici:**
+
+    TimestampContainer(byte * _rawByte, int _size);
+    Timestamp value(int i);
+    Timestamp &get(int i);
+    int size();
+   ~TimestampContainer();
+
+**Privati:**
+
+
 ### TsC Descrizione Metodi
 
 ## Timestamp - Ts
