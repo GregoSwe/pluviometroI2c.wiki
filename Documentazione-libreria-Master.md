@@ -26,7 +26,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ SlaveComunicationHandler() |  Documentazione-libreria-Master#slavecomunicationhandler]]
         - [[ int requireNewTimestamp(byte _slaveAddress) |  Documentazione-libreria-Master#int-requirenewtimestampbyte-_slaveaddress]]
         - [[ int requireUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requireusedmemorybyte-_slaveaddress]]
-        - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#]]
+        - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requiredeletememorybyte-_slaveaddress]]
         - [[ |  Documentazione-libreria-Master#]]
         - [[ |  Documentazione-libreria-Master#]]
       - Privati
