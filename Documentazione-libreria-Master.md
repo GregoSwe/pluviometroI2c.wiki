@@ -204,6 +204,7 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+
 **Pubblici:**
 
 Costruttore della classe
