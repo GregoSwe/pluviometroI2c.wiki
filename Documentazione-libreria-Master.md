@@ -6,7 +6,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
 #Indice
 
 [[Componenti Software | Documentazione-libreria-Master#componenti-software]]
--  **[[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]** 
+-  _**[[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]**_ 
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#sic-metodi]]
@@ -17,7 +17,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
         - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
       - Privati
-- **[[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]**
+- _**[[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]**_
   - [[Attributi | Documentazione-libreria-Master#sch-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sch-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#sch-metodi]]
@@ -40,14 +40,14 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
     - [[Descrizione Metodi | Documentazione-libreria-Master#tsc-descrizione-metodi]]
       - Pubblici
       - Privati
--  **[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**
+-  _**[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**_
   - [[Attributi | Documentazione-libreria-Master#ts-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#ts-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#ts-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#ts-descrizione-metodi]]
       - Pubblici
       - Privati
--  **[[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]**
+-  _**[[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]**_
   - [[Attributi | Documentazione-libreria-Master#cnv-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#cnv-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#cnv-metodi]]
