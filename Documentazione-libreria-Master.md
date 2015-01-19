@@ -252,6 +252,20 @@ Metodo che richiede alla scheda Slave che vengano cancellati i byte presenti in 
 - Metodo usati:
 - `requireInteger(_slaveAddress,5)`: metodo che richiede tramite protocollo I2C il numero byte che sono stati cancellati dalla memoria EEPROM della scheda Slave.
 
+#### ` byte* getNewTimestamp(byte _slaveAddress, bool _letUnread)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che richiede alla scheda Slave tramite protocollo I2C di ricevere i byte contenenti i Timestamp ancora non letti, lasciandoli poi non letti oppure contrassegnandoli come letti.
+
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave da interrogare;
+  - `bool _letUnread`: booleano che identifica se i byte che sono stati ricevuti devono essere considerati letti `(_letUnread == false)` oppure come non letti `(_letUnread == true)`.
+- Metodi utilizzati:
+  - `int requireNewTimestamp(_slaveAddress)`: metodo che richiede il numero di byte da leggere
+  - `byte* requireBytes(_slaveAddress,requestType,howManyByte)`: metodo che richiede tramite protocollo I2C un numero preciso di byte (howManyByte) alla scheda Slave a seconda del tipo di richiesta da effettuare:
+    - `requestType == 3`: i byte che si ricevono vengono contrassegnati come letti;
+    - `requestType == 2`: i byte che si ricevono non vengono contrassegnati come letti 
 **Privati:**
 
 
