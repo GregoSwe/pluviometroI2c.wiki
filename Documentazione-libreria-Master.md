@@ -285,15 +285,15 @@ Metodo che richiede alla scheda Slave tramite protocollo I2C che venga trasmessa
 
 **Privati:**
 
-### `void prepareSlaveRequest(byte _slaveAddress, byte _requestType)`
+##### `void prepareSlaveRequest(byte _slaveAddress, byte _requestType)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-### `byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes)`
+##### `byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
     
-### `int requireInteger(byte _slaveAddress, byte _requestType)`
+##### `int requireInteger(byte _slaveAddress, byte _requestType)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
