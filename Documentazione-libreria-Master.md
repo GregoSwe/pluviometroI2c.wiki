@@ -340,6 +340,8 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 **Pubblici:**
 
+     
+
 **Privati:**
 
     Timestamp* timestampArray;
@@ -366,8 +368,46 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 **Privati:**
 
+     
+
 
 ### TsC Descrizione Metodi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+#### `TimestampContainer(byte * _rawByte, int _size)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Costruttore della classe, nella quale viene costruito tramite operatore `new` un array contenente oggetti della classe [[ Timestamp | Documentazione-libreria-Master#timestamp---ts]]
+
+- Parametri:
+  - `byte _rawByte`: array di byte contenenti le informazioni compresse;
+  - `int _size`: intero raffigurante la grandezza dell'array di byte.
+- Metodi utilizzati:
+  - `decompress(int*,byte*)`: metodo della superclasse [[ Converter | Documentazione-libreria-Master#converter---cnv]] che converte le informazioni compresse in 6 byte nelle informazioni corrispondenti nel formato corretto. Vedi [[Ottimizzazione memoria].(https://github.com/GregoSwe/pluviometroI2c/wiki/ottimizzazione-dello-spazio-occupato-in-memoria) 
+- Variabili direttamente modificate:
+  - `Timestamp* timestampArray`;
+  - `int sizeOf`.
+- **Note**: l'array di byte _rawByte, concluso il costruttore, verrà eliminato tramite l'operatore `delete []`, così da liberare la memoria da informazioni ridondanti, in quanto i parametri contenuti nei byte compressi, ora sono memorizzati in un formato più compressibile ed accessibile.
+
+#### `Timestamp value(int i)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+#### `Timestamp &get(int i)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+    
+#### `int size()`  
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+#### `~TimestampContainer()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
 
 ## Timestamp - Ts
 ### Ts Attributi
