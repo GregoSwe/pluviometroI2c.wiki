@@ -27,7 +27,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ int requireNewTimestamp(byte _slaveAddress) |  Documentazione-libreria-Master#int-requirenewtimestampbyte-_slaveaddress]]
         - [[ int requireUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requireusedmemorybyte-_slaveaddress]]
         - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requiredeletememorybyte-_slaveaddress]]
-        - [[ |  Documentazione-libreria-Master#]]
+        - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
         - [[ |  Documentazione-libreria-Master#]]
       - Privati
 - **[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**
@@ -266,6 +266,22 @@ Metodo che richiede alla scheda Slave tramite protocollo I2C di ricevere i byte 
   - `byte* requireBytes(_slaveAddress,requestType,howManyByte)`: metodo che richiede tramite protocollo I2C un numero preciso di byte (howManyByte) alla scheda Slave a seconda del tipo di richiesta da effettuare:
     - `requestType == 3`: i byte che si ricevono vengono contrassegnati come letti;
     - `requestType == 2`: i byte che si ricevono non vengono contrassegnati come letti 
+
+#### `byte* getUsedMemory(byte _slaveAddress)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che richiede alla scheda Slave tramite protocollo I2C che venga trasmessa tutta la memoria contenente Timestamp.
+
+- Parametri:
+  - byte _slaveAddress`: indirizzo della scheda Slave da interrogare;
+- Metodi utilizzati:
+  - `int requireNewTimestamp(_slaveAddress)`: metodo che richiede il numero di byte da leggere
+  - `byte* requireBytes(_slaveAddress,requestType,howManyByte)`: metodo che richiede tramite protocollo I2C un numero preciso di byte (howManyByte) alla scheda Slave a seconda del tipo di richiesta da effettuare:
+    - `requestType == 4`: richiede tutti i byte che sono presenti in memoria utilizzati per salvare Timestamp;
+
+
+
 **Privati:**
 
 
