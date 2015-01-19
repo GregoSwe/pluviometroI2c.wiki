@@ -30,7 +30,10 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
         - [[ byte* getUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#byte-getusedmemorybyte-_slaveaddress]]
       - Privati
-- **[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**
+        - [[ | Documentazione-libreria-Master# ]]
+        - [[ | Documentazione-libreria-Master# ]]
+        - [[ | Documentazione-libreria-Master# ]]
+- ****[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]****
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
