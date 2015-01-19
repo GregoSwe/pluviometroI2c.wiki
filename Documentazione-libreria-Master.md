@@ -30,9 +30,9 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
         - [[ byte* getUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#byte-getusedmemorybyte-_slaveaddress]]
       - Privati
-        - [[ void prepareSlaveRequest(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master# ]]
-        - [[ byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes) | Documentazione-libreria-Master# ]]
-        - [[ int requireInteger(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master# ]]
+        - [[ void prepareSlaveRequest(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master#void-prepareslaverequestbyte-_slaveaddress-byte-_requesttype ]]
+        - [[ byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes) | Documentazione-libreria-Master#byte-requirebytesbyte-_slaveaddress-byte-_requesttype-int-_howmanybytes ]]
+        - [[ int requireInteger(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master#int-requireintegerbyte-_slaveaddress-byte-_requesttype ]]
 - _**[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**_
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
@@ -285,15 +285,15 @@ Metodo che richiede alla scheda Slave tramite protocollo I2C che venga trasmessa
 
 **Privati:**
 
-#### `void prepareSlaveRequest(byte _slaveAddress, byte _requestType)`
+### `void prepareSlaveRequest(byte _slaveAddress, byte _requestType)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-#### `byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes)`
+### `byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
     
-#### `int requireInteger(byte _slaveAddress, byte _requestType)`
+### `int requireInteger(byte _slaveAddress, byte _requestType)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
