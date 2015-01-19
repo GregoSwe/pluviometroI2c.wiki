@@ -39,6 +39,9 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#tsc-descrizione-metodi]]
       - Pubblici
+        - [[ | Documentazione-libreria-Master# ]]
+        - [[ | Documentazione-libreria-Master# ]]
+        - [[ | Documentazione-libreria-Master# ]]
       - Privati
 -  _**[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**_
   - [[Attributi | Documentazione-libreria-Master#ts-attributi]]
