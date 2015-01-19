@@ -30,9 +30,9 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
         - [[ byte* getUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#byte-getusedmemorybyte-_slaveaddress]]
       - Privati
-        - [[ | Documentazione-libreria-Master# ]]
-        - [[ | Documentazione-libreria-Master# ]]
-        - [[ | Documentazione-libreria-Master# ]]
+        - [[ void prepareSlaveRequest(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master# ]]
+        - [[ byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes) | Documentazione-libreria-Master# ]]
+        - [[ int requireInteger(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master# ]]
 - _**[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**_
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
@@ -283,9 +283,19 @@ Metodo che richiede alla scheda Slave tramite protocollo I2C che venga trasmessa
   - `byte* requireBytes(_slaveAddress,requestType,howManyByte)`: metodo che richiede tramite protocollo I2C un numero preciso di byte (howManyByte) alla scheda Slave a seconda del tipo di richiesta da effettuare:
     - `requestType == 4`: richiede tutti i byte che sono presenti in memoria utilizzati per salvare Timestamp;
 
-
-
 **Privati:**
+
+#### `void prepareSlaveRequest(byte _slaveAddress, byte _requestType)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+#### `byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+    
+#### `int requireInteger(byte _slaveAddress, byte _requestType)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
 
 
 
