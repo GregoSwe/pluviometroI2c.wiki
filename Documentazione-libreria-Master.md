@@ -327,8 +327,27 @@ Metodo che ritorna un intero richiesto tramite protocollo I2C alla scheda Slave 
 
 
 ## TimestampContainer - TsC
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Classe adibita per convertire i byte compressi contenenti le informazioni dei timestamp, ricevuti tramite protocollo I2C dalla scheda Slave,in un formato più facilmente utilizzabile. Oltre a convertire i byte, questa classe è progettate per funzionare da collezione di oggetti di tipo [[ Timestamp | Documentazione-libreria-Master#timestamp---ts]] e fornire un'interfaccia per potervi accedere.
+
 ### TsC Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Privati:**
+
+    Timestamp* timestampArray;
+    int sizeOf; 
+
 ### TsC Descrizione Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+
 ### TsC Metodi
 ### TsC Descrizione Metodi
 
