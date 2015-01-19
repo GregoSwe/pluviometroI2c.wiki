@@ -39,9 +39,11 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#tsc-descrizione-metodi]]
       - Pubblici
-        - [[ | Documentazione-libreria-Master# ]]
-        - [[ | Documentazione-libreria-Master# ]]
-        - [[ | Documentazione-libreria-Master# ]]
+        - [[ TimestampContainer(byte * _rawByte, int _size) | Documentazione-libreria-Master#timestampcontainerbyte--_rawbyte-int-_size ]]
+        - [[ Timestamp value(int i) | Documentazione-libreria-Master#timestamp-valueint-i ]]
+        - [[ Timestamp &get(int i) | Documentazione-libreria-Master#timestamp-getint-i ]]
+        - [[ int size() | Documentazione-libreria-Master#int-size ]]
+        - [[ ~TimestampContainer() | Documentazione-libreria-Master#timestampcontainer ]]
       - Privati
 -  _**[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**_
   - [[Attributi | Documentazione-libreria-Master#ts-attributi]]
