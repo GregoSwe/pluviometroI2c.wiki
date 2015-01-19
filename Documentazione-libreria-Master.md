@@ -316,6 +316,14 @@ Metodo che ritorna i byte richiesti attraverso protocollo I2C alla scheda Slave 
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+Metodo che ritorna un intero richiesto tramite protocollo I2C alla scheda Slave a seconda del tipo di richieste effettuato.
+
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave da interrogare;
+  - `byte _requestType`: variabile che identifica il tipo di richiesta che la scheda Slave deve preparare ad accogliere;
+- Metodi usati:
+  - prepareSlaveRequest(_slaveAddress,_requestType);
+- **Note** : in questo metodo viene utilizzata la libreria `Wire` per la comunicazione I2C con la scheda Slave.
 
 
 ## TimestampContainer - TsC
