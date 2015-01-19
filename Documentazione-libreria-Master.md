@@ -228,6 +228,19 @@ Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Sl
 - Metodi utilizzati:
   - `requireInteger(_slaveAddress,0)`: metodo che richiede tramite protocollo I2C il numero di timestamp presenti nella memoria che devono ancora essere letti.
 
+
+#### `int requireUsedMemory(byte _slaveAddress)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il numero di byte totali occupati nella memoria EEPROM della scheda Slave. Questa richiesta viene effettuata tramite protocollo I2C.
+
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave da interrogare;
+- Metodo usati:
+- `requireInteger(_slaveAddress,1)`: metodo che richiede tramite protocollo I2C il numero byte totali usati per salvare i timestamp nella memoria EEPROM.
+
+
 **Privati:**
 
 
