@@ -397,17 +397,36 @@ Costruttore della classe, nella quale viene costruito tramite operatore `new` un
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+Metodo che ritorna l'oggetto Timestamp nella posizione i-esima per valore
+
+- Parametri:
+  - `int i` : indice del Timestamp che si vuole recuperare ( i [0,size()-1])
+
 #### `Timestamp &get(int i)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
-    
+
+Metodo che ritorna un riferimento all'oggetto Timestamp nella posizione i-esima
+
+- Parametri:
+  - `int i` : indice del Timestamp che si vuole recuperare ( i [0,size()-1])    
+
 #### `int size()`  
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+Metodo che ritorna il numero dei Timestamp contenuti all'interno dell'oggetto TimestampContainer
+
+
+
 #### `~TimestampContainer()`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
+
+Distruttore della classe che si preoccupa di cancellare timestampArray tramite l'operazione `delete[]`, in modo da liberare la memoria.
+
+- Variabili direttamente modificate:
+  - `Timestamp* timestampArray`: viene effettuata la `delete[]` dell'intero array.
 
 ## Timestamp - Ts
 ### Ts Attributi
