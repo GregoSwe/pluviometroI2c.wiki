@@ -309,7 +309,7 @@ Metodo che ritorna i byte richiesti attraverso protocollo I2C alla scheda Slave 
   - `int _howManyBytes`: numero di Byte che devono essere richiesti alla scheda Slave.
 - Metodi utilizzati:
   - `prepareSlaveRequest(_slaveAddress,_requestType)`: metodo utilizzato per preparare la scheda Slave ad inviare i dati richiesti a seconda del _requestType.
-  - Note: in questo metodo vengono effettuate più richieste tramite protocollo I2C, poichè non è possibile richiedere più di 30 byte alla volta. Quindi nel caso in cui si richiedono più di 30 byte, all'interno del metodo vengono effettuate il numero adeguato di richieste su protocollo I2C alla scheda Slave, la quale a sua volta è programmata per rispondere con i byte corretti di volta in volta.
+- **Note**: in questo metodo vengono effettuate più richieste tramite protocollo I2C, poichè non è possibile richiedere più di 30 byte alla volta. Quindi nel caso in cui si richiedono più di 30 byte, all'interno del metodo vengono effettuate il numero adeguato di richieste su protocollo I2C alla scheda Slave, la quale a sua volta è programmata per rispondere con i byte corretti di volta in volta.
 
     
 ##### `int requireInteger(byte _slaveAddress, byte _requestType)`
