@@ -6,7 +6,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
 #Indice
 
 [[Componenti Software | Documentazione-libreria-Master#componenti-software]]
-- [[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]
+-  **[[SlaveInterfaceClass - SIC | Documentazione-libreria-Master#slaveinterfaceclass---sic]]** 
   - [[Attributi | Documentazione-libreria-Master#sic-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sic-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#sic-metodi]]
@@ -17,28 +17,34 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
         - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
       - Privati
-- [[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]
+- **[[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]**
   - [[Attributi | Documentazione-libreria-Master#sch-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sch-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#sch-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#sch-descrizione-metodi]]
       - Pubblici
+        - [[ SlaveComunicationHandler() |  Documentazione-libreria-Master#slavecomunicationhandler]]
+        - [[ int requireNewTimestamp(byte _slaveAddress) |  Documentazione-libreria-Master#int-requirenewtimestampbyte-_slaveaddress]]
+        - [[ |  Documentazione-libreria-Master#]]
+        - [[ |  Documentazione-libreria-Master#]]
+        - [[ |  Documentazione-libreria-Master#]]
+        - [[ |  Documentazione-libreria-Master#]]
       - Privati
-- [[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]
+- **[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#tsc-descrizione-metodi]]
       - Pubblici
       - Privati
-- [[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]
+-  **[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**
   - [[Attributi | Documentazione-libreria-Master#ts-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#ts-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#ts-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#ts-descrizione-metodi]]
       - Pubblici
       - Privati
-- [[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]
+-  **[[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]**
   - [[Attributi | Documentazione-libreria-Master#cnv-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#cnv-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#cnv-metodi]]
