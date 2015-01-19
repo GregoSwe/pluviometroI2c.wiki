@@ -25,8 +25,8 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
       - Pubblici
         - [[ SlaveComunicationHandler() |  Documentazione-libreria-Master#slavecomunicationhandler]]
         - [[ int requireNewTimestamp(byte _slaveAddress) |  Documentazione-libreria-Master#int-requirenewtimestampbyte-_slaveaddress]]
-        - [[ |  Documentazione-libreria-Master#]]
-        - [[ |  Documentazione-libreria-Master#]]
+        - [[ int requireUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requireusedmemorybyte-_slaveaddress]]
+        - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#]]
         - [[ |  Documentazione-libreria-Master#]]
         - [[ |  Documentazione-libreria-Master#]]
       - Privati
@@ -240,6 +240,17 @@ Metodo che ritorna il numero di byte totali occupati nella memoria EEPROM della 
 - Metodo usati:
 - `requireInteger(_slaveAddress,1)`: metodo che richiede tramite protocollo I2C il numero byte totali usati per salvare i timestamp nella memoria EEPROM.
 
+
+#### `int requireDeleteMemory(byte _slaveAddress)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che richiede alla scheda Slave che vengano cancellati i byte presenti in memoria e che vengano ripristinati i contatori al valore di default. In oltre ritorna il numero di byte che sono stati in questo modo cancellati.
+
+- Parametri:
+  - `byte _slaveAddress`: indirizzo della scheda Slave da interrogare;
+- Metodo usati:
+- `requireInteger(_slaveAddress,5)`: metodo che richiede tramite protocollo I2C il numero byte che sono stati cancellati dalla memoria EEPROM della scheda Slave.
 
 **Privati:**
 
