@@ -28,7 +28,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ int requireUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requireusedmemorybyte-_slaveaddress]]
         - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requiredeletememorybyte-_slaveaddress]]
         - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
-        - [[ |  Documentazione-libreria-Master#]]
+        - [[ byte* getUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#byte-getusedmemorybyte-_slaveaddress]]
       - Privati
 - **[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
