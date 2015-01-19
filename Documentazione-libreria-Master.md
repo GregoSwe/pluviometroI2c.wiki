@@ -33,7 +33,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ | Documentazione-libreria-Master# ]]
         - [[ | Documentazione-libreria-Master# ]]
         - [[ | Documentazione-libreria-Master# ]]
-- ****[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]****
+- _**[[TimestampContainer - TsC | Documentazione-libreria-Master#timestampcontainer---tsc]]**_
   - [[Attributi | Documentazione-libreria-Master#tsc-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#tsc-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#tsc-metodi]]
