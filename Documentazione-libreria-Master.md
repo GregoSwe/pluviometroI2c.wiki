@@ -352,6 +352,8 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 ### TsC Metodi
 
+[[ torna su | Documentazione-libreria-Master#indice]]
+
 **Pubblici:**
 
     TimestampContainer(byte * _rawByte, int _size);
