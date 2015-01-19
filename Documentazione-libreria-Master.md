@@ -387,7 +387,7 @@ Costruttore della classe, nella quale viene costruito tramite operatore `new` un
   - `byte _rawByte`: array di byte contenenti le informazioni compresse;
   - `int _size`: intero raffigurante la grandezza dell'array di byte.
 - Metodi utilizzati:
-  - `decompress(int*,byte*)`: metodo della superclasse [[ Converter | Documentazione-libreria-Master#converter---cnv]] che converte le informazioni compresse in 6 byte nelle informazioni corrispondenti nel formato corretto. Vedi [[Ottimizzazione memoria].(https://github.com/GregoSwe/pluviometroI2c/wiki/ottimizzazione-dello-spazio-occupato-in-memoria) 
+  - `decompress(int*,byte*)`: metodo della superclasse [[ Converter | Documentazione-libreria-Master#converter---cnv]] che converte le informazioni compresse in 6 byte nelle informazioni corrispondenti nel formato corretto. Vedi [Ottimizzazione memoria](https://github.com/GregoSwe/pluviometroI2c/wiki/ottimizzazione-dello-spazio-occupato-in-memoria).
 - Variabili direttamente modificate:
   - `Timestamp* timestampArray`;
   - `int sizeOf`.
