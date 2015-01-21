@@ -461,6 +461,18 @@ Questa classe rende semplice l'utilizzo di queste informazioni
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+**Pubblici:**
+
+**Privati:**
+
+- `byte _day`: byte rappresentante il giorno del mese (valore compreso tra 1 e 31);
+- `byte _month`: byte rappresentante il mese dell'anno (valore compreso tra 1 e 12);
+- `int _year`: byte rappresentante l'anno (valore compreso tra 0 e 99);
+- `byte _hour`: byte rappresentante l'ora del giorno (valore compreso tra 0 e 23);
+- `byte _minute`: byte rappresentante i minuti dell'ora (valore compreso tra 0 e 59);
+- `byte _second`: byte rappresentante i secondi dei minuti (valore compreso tra 0 e 59);
+- `int _counter`: intero rappresentante il numero del timestamp memorizzato dall'ultima lettura.     
+
 ### Ts Metodi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
@@ -483,6 +495,21 @@ Questa classe rende semplice l'utilizzo di queste informazioni
 ### Ts Descrizione Metodi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
+
+#### `Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Costruttore della classe; vengono inizializzate le variabili.
+
+- Variabili direttamente modificate:
+  - byte _day;
+  - byte _month;
+  - int _year;
+  - byte _hour;
+  - byte _minute;
+  - byte _second;
+  - int _counter;  
 
 ## Converter - Cnv
 ### Cnv Attributi
