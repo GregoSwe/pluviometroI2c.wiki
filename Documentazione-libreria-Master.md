@@ -17,7 +17,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
         - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
       - Privati
-- _**[[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]**_
+- **[[SlaveComunicationHandler - SCH | Documentazione-libreria-Master#slavecomunicationhandler---sch]]**
   - [[Attributi | Documentazione-libreria-Master#sch-attributi]]
     - [[Descrizione Attributi | Documentazione-libreria-Master#sch-descrizione-attributi]]
   - [[Metodi | Documentazione-libreria-Master#sch-metodi]]
@@ -126,6 +126,13 @@ Private:
     
 
 ### SIC Descrizione Metodi
+
+- Pubblici
+        - [[SlaveIntefaceClass(byte _slaveAddress) | Documentazione-libreria-Master#slaveinterfaceclassbyte-_slaveaddress]]
+        - [[TimestampContainer requireTimestamp() | Documentazione-libreria-Master#timestampcontainer-requiretimestamp]]
+        - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
+        - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
+      - Privati
 
 Pubblici:
 
