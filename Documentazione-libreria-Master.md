@@ -626,22 +626,13 @@ Questa classe è stata creata per fornire tutti i metodi di necessari per la con
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-**Pubblici:**
-
-    public:
-
-**Privati:**
-
-    private:
-
+    none
 
 ### Cnv Descrizione Attributi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-**Pubblici:**
-
-**Privati:**
+    none
 
 ### Cnv Metodi
 
