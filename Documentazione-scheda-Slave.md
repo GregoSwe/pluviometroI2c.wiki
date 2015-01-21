@@ -279,7 +279,9 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 **Privati**
 
 - ####`void ask_time(int * _params)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
+
   Metodo che interroga la RTC per recuperare le informazioni del timestamp. 
   - Parametri:
     - `int* _params` (modificato all'interno della funzione): puntatore ad un array di interi nel quale verranno salvate le informazioni nel seguente ordine {giorno, mese, anno, ore, minuti, secondi}. 
