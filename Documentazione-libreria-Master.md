@@ -629,6 +629,8 @@ Questa classe è stata creata per fornire tutti i metodi di necessari per la con
 
 #### `int get_info(byte* _byteArray,int _type)`
 
+[[ torna su | Documentazione-libreria-Master#indice]]
+
 Metodo che ritorna il valore intero di una informazione compressa contenuta all'interno dell'array di byte contenente i valori compressi del timestamp.
 
 - Parametri:
