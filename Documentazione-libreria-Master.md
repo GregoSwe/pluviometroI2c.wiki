@@ -614,11 +614,27 @@ Questa classe è stata creata per fornire tutti i metodi di necessari per la con
 
 **Protetti:**
 
-#### `int get_info(byte* _byteArray,int _type)`
-
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+#### `int get_info(byte* _byteArray,int _type)`
+
+Metodo che ritorna il valore intero di una informazione compressa contenuta all'interno dell'array di byte contenente i valori compressi del timestamp.
+
+- Parametri:
+  - `byte* _byteArray`: array di byte contenente le informazioni del timestamp in un formato compresso;
+  - `int _type`: intero che rappresenta il tipo di informazione che si desidera ricevere:
+    - `_type == 0`: ritorna il valore del **giorno** ;
+    - `_type == 1`: ritorna il valore del **mese**;
+    - `_type == 2`: ritorna il valore dell'**anno**;
+    - `_type == 3`: ritorna il valore dell'**ora**;
+    - `_type == 4`: ritorna il valore dei **minuti**;
+    - `_type == 5`: ritorna il valore dei **secondi**;
+    - `_type == 6`: ritorna il valore del **contatore**;
+
+
 #### `void  decompress(byte * _compressedByte, int * _integerArray)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
 
 Metodo che inserisce nell'array di interi _integerArray i byte di un timestamp compressi in _compressedByte
 
@@ -633,9 +649,3 @@ Metodo che inserisce nell'array di interi _integerArray i byte di un timestamp c
   - x[4]: valore dei **minuti**;
   - x[5]: valore dei **secondi**;
   - x[6]: valore del **contatore**;
-
-[[ torna su | Documentazione-libreria-Master#indice]]
-
-**Pubblici:**
-
-**Protetti:**
