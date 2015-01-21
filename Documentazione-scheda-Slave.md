@@ -148,7 +148,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 **Pubblici**
 
-- ####`MemoryHandlerClass()` 
+####`MemoryHandlerClass()` 
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
  Costruttore della classe;
@@ -161,7 +162,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `MAXSTACK`;
     - `interrupted`
 
-- ####`void storeTimestamp()`
+####`void storeTimestamp()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
@@ -171,12 +173,14 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `incrementCounters()`;
     - `writeEEPROM()`.
 
-- ####`int newTimestamp()` 
+####`int newTimestamp()` 
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna il numero di timestamp inseriti in memoria dall'ultima lettura effettuata dalla scheda Master;
 
-- ####`byte* getNewTimestamp(bool _letUnread)`
+####`byte* getNewTimestamp(bool _letUnread)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna un array di byte contenente i timestamp inseriti in memoria dall'ultima lettura effettuata.
@@ -193,7 +197,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
-- ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
+####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna un array di byte, di dimensioni [_howmany], contenente i timestamp inseriti in memoria non ancora letti, compresi in un determinato intervallo;
@@ -213,12 +218,14 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
-- ####`int memoryUsed()`
+####`int memoryUsed()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna il numero di byte che sono occupati da timestamp in memoria;
 
-- ####`byte* getMemoryUsed()`
+####`byte* getMemoryUsed()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
  Metodo che ritorna tutta la memoria utilizzata in memoria;
@@ -227,7 +234,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
 
-- ####`byte *getMemoryUsed(int _from,int _howMany)`
+####`byte *getMemoryUsed(int _from,int _howMany)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
     Metodo che ritorna un blocco di memoria
@@ -240,21 +248,24 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`;
     - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
 
-- ####`void checkInterrupt()`
+####`void checkInterrupt()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che controlla se c'è stata una interrupt che inizia il protocollo di salvataggio di un nuovo timestamp;
   - Metodi usati:
       - `storeTimestamp()`.
 
-- ####`void interrupt()`
+####`void interrupt()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
   
   Metodo che viene invocato nel momento in cui avviene una interruzione e viene cambiato il valore della variabile che rappresenta questo evento
    - Variabili direttamente modificate:
      - `interrupted`.
 
-- ####`int eraseMemory()`
+####`int eraseMemory()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che cancella la memoria, ripristina i contatori a zero e ritorna il numero totale di byte cancellati.
@@ -278,7 +289,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 **Privati**
 
-- ####`void ask_time(int * _params)`
+####`void ask_time(int * _params)`
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
@@ -286,7 +297,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Parametri:
     - `int* _params` (modificato all'interno della funzione): puntatore ad un array di interi nel quale verranno salvate le informazioni nel seguente ordine {giorno, mese, anno, ore, minuti, secondi}. 
 
-- ####`void setCounters()`
+####`void setCounters()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
   
   Metodo che legge dalla EEPROM interna al microcontrollore le variabili salvate al suo interno e inizializza le suddette variabili con i valori appropriati.
@@ -295,7 +307,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `timestampCount`;
     - `lastTimestampPosition`.
 
-- ####`void compressInformation(byte * _compressedValue, int * _array)`
+####`void compressInformation(byte * _compressedValue, int * _array)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che trasforma le informazioni a 8byte del timestamp e le comprime in 6byte.
@@ -303,7 +316,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - ` _compressedValue`(modificato all'interno del metodo): puntatore ad un array di byte nel quale verranno inseriti i valori compressi del timestamp;
     - `_array`: array di interi nel quale sono presenti le informazioni non compresse del timestamp.
 
-- ####`void writeEEPROM(unsigned int,byte)`
+####`void writeEEPROM(unsigned int,byte)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che scrive in memoria EEPROM un byte.
@@ -311,14 +325,16 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `unsigned int`: intero che specifica l'indirizzo di memoria;
     - `byte`: byte da salvare in memoria.
 
-- ####`byte readEEPROM(unsigned int)`
+####`byte readEEPROM(unsigned int)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna un byte letto dalla memoria EEPROM
   - Parametri:
     - `unsigned int`: indirizzo da cui leggere.
 
-- ####`byte * getMemory(int _from,int _to)`
+####`byte * getMemory(int _from,int _to)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna un array di byte letti in memoria. Se _from è maggiore di _to significa che c'è stato un reset della memoria, quindi verrà ritornata la memoria da [_from,MAXMEMORY] a [0,_to].
@@ -326,7 +342,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `int _from`: intero che identifica la posizione in memoria da cui iniziare a leggere;
     - `int _to`: intero che identifica il punto in cui bisogna fermare la lettura.
 
-- ####`int incrementCounters()`
+####`int incrementCounters()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna la posizione in cui si può iniziare a scrivere un nuovo timestamp e incrementa i contatori. Se si ha raggiunto il limite massimo di timestamp salvabili nella memoria il contatore (`currentPosition`) viene riportato a zero.
@@ -336,17 +353,20 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
     - `currentPosition`;
     - `timestampCount`.
 
-- ####`byte decToBcd(byte _val)` 
+####`byte decToBcd(byte _val)` 
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che converte un valore da decimale in esadecimale
 
-- ####`byte bcdToDec(byte _val)`
+####`byte bcdToDec(byte _val)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che converte un valore da esadecimale in decimale
 
-- ####`int getInfo(int _position, int _type)`
+####`int getInfo(int _position, int _type)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che torna un l'informazione {giorno, mese, anno, ore, minuti, secondi, contatore} di un timestamp in una determinata posizione logica nella memoria EEPROM.
@@ -356,7 +376,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Metodi usati:
     - `readEEPROM()`;
 
-- ####`int getInfo(byte*_byteArray, int _type)`
+####`int getInfo(byte*_byteArray, int _type)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che ritorna l'informazione {giorno, mese, anno, ore, minuti, secondi, contatore} desiderata di un timestamp passato come array.
@@ -366,7 +387,8 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Metodi usati:
     - `readEEPROM()`:
 
-- ####`void updateCounter(int, int, int)`      
+####`void updateCounter(int, int, int)`   
+   
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che modifica il valore di un contatore all'interno della memoria EEPROM del microcontrollore
@@ -440,7 +462,8 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 
 **Pubblici**
 
-- ####`MasterComunicationHandlerClass()`
+####`MasterComunicationHandlerClass()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Costruttore della classe
@@ -450,7 +473,8 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
     - `buffer`;
     - `MAXRAM`.
 
-- ####`void selectAction(byte _actionType)`
+####`void selectAction(byte _actionType)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che imposta il tipo di azione che deve essere programmata
@@ -458,7 +482,8 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
     - `byte _actionType`: byte che rappresenta il tipo di azione che deve essere programmata.
 
 
-- ####`void prepareAction()`
+####`void prepareAction()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che controlla il valore di requestType e crea l'oggetto Action adeguato, così caricando in memoria le informazioni necessarie per rispondere alla richiesta effettuata dal Master. Prima di creare una nuova Action si assicura di eliminare quella precedente.
@@ -474,14 +499,16 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
     - `action`. 
 
 
-- ####`void executeAction()`
+####`void executeAction()`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che esegue il corpo dell'azione preparata in precedenza
 
  **Privati:**
 
-- ####`void sendBytes(byte* _bytes,int _howMany)`
+####`void sendBytes(byte* _bytes,int _howMany)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che invia tramite protocollo I2C un array di byte.
@@ -490,7 +517,8 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
     - `byte* _bytes`: byte da inviare tramite protocollo I2C;
     - `int _howMany`: intero che rappresenta il numero di byte che si desidera inviare.
 
-- ####`void sendInteger(int _integer)`
+####`void sendInteger(int _integer)`
+
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che invia tramite protocollo I2C un intero.
