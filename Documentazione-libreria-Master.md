@@ -59,7 +59,7 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
         - [[ byte hour() | Documentazione-libreria-Master#byte-hour]]
         - [[ byte minute() | Documentazione-libreria-Master#byte-minute]]
         - [[ byte second() | Documentazione-libreria-Master#byte-second]]
-        - [[ byte counter() | Documentazione-libreria-Master#byte-counter]]
+        - [[ int counter() | Documentazione-libreria-Master#int-counter]]
       - Privati
 -  _**[[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]**_
   - [[Attributi | Documentazione-libreria-Master#cnv-attributi]]
@@ -543,7 +543,7 @@ Questa classe rende semplice l'utilizzo di queste informazioni
   - [[ byte hour() | Documentazione-libreria-Master#byte-hour]]
   - [[ byte minute() | Documentazione-libreria-Master#byte-minute]]
   - [[ byte second() | Documentazione-libreria-Master#byte-second]]
-  - [[ byte counter() | Documentazione-libreria-Master#byte-counter]]
+  - [[ int counter() | Documentazione-libreria-Master#int-counter]]
 
 #### `Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c)`
 
