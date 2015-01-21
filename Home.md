@@ -11,7 +11,7 @@ Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.i
 
 ![Schema connessioni ](https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/pluvi_bb.png)
 ********************************
-###Librerie utilizzate:
+###Librerie esterne utilizzate:
 
 - [Wire.h](http://arduino.cc/en/reference/wire) -> per la comunicazione I2C;
 - [DS1307RTC.h](https://www.pjrc.com/teensy/td_libs_DS1307RTC.html) -> per l'interrogazione tramite I2C della RTC;
