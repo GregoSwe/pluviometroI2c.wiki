@@ -54,7 +54,7 @@ Questo package ha lo scopo di raggruppare tutte le componenti software dedicate 
 *  Memoria  EEPROM 24LC256 da 32kb;
 *  Tiny RTC.
 
-Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occupato in memoria]] dalle informazioni da salvare e un protocollo di interrogazione I2C per il trasferimento dei dati sempre attraverso protocollo I2C.
+Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occupato in memoria]] dalle informazioni da salvare e un protocollo di interrogazione I2C per il trasferimento dei dati verso la scheda Master attraverso un protocollo personalizzato I2C.
 
 # Componenti software:
 ## [MemoryHandler - MH](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
