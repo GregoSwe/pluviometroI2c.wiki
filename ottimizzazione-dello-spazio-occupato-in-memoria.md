@@ -1,7 +1,7 @@
 ###Descrizione
-In questa sezione si introduce come i singoli timestamp vengano salvati ottimizzando al meglio lo spazio in memoria.
+In questa sezione viene spiegato come i timestamp vengono salvati ottimizzando al meglio lo spazio in memoria.
 
-**Timestamp** -> con timestamp si intende un insieme di dati composti da:
+**Timestamp non ottimizzato** -> con timestamp si intende un insieme di dati composti da:
 - Data;
     - Giorno; 1 byte
     - Mese; 1 byte
@@ -21,8 +21,8 @@ La rappresentazione dei timestamp in memoria avviene invece sfruttando al massim
 ****
 
 * 2 byte per la data:
- * 5 bit giorno :  0-31;
- * 4 bit mese   :  0-11;
+ * 5 bit giorno :  1-31;
+ * 4 bit mese   :  1-12;
  * 7 bit anno   :  0-99. 
 * 2 byte + 1 bit tempo:
  * 5 bit ora :   0-23;
