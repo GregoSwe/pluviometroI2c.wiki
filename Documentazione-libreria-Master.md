@@ -103,8 +103,8 @@ Pubblici:
 
 Privati:
 
-- `SlaveComuncationHandler SCH` -> Riferimento alla classe SlaveComunicationHandler, componente per l'interfaccia con la scheda Slave tramite protocollo I2C.
-- `byte slaveAddress` -> indirizzo della scheda Slave indispensabile per l'utilizzo della libreria Wire
+- `SlaveComuncationHandler SCH`: Riferimento alla classe SlaveComunicationHandler, componente per l'interfaccia con la scheda Slave tramite protocollo I2C.
+- `byte slaveAddress`: indirizzo della scheda Slave indispensabile per l'utilizzo della libreria Wire
 
 
 ### SIC Metodi
@@ -154,8 +154,8 @@ Costruttore della classe;
 Metodo che ritorna un oggetto di tipo `TimestampContainer` contenente tutti i nuovi timestamp salvati dalla scheda Slave.
 
 - Metodi utilizzati:
-  - `SCH.requireNewTimestamp(slaveAddress)` -> ritorna il numero di byte di nuovi timestamp presenti in memoria;
-  - `SCH.getNewTimestamp(slaveAddress,false)` -> ritorna i byte dei timestamp compressi;
+  - `SCH.requireNewTimestamp(slaveAddress)`: ritorna il numero di byte di nuovi timestamp presenti in memoria;
+  - `SCH.getNewTimestamp(slaveAddress,false)`: ritorna i byte dei timestamp compressi;
    
 
 #### `int resetMemory()`
@@ -166,7 +166,7 @@ Metodo che ritorna un oggetto di tipo `TimestampContainer` contenente tutti i nu
 Metodo che richiede alla scheda Slave connessa al pluviometro di cancellare la memoria all'interno della memoria EEPROM esterna e di ripristinare i contatori, infine ritorna il numero di byte che sono stati cancellati.
 
 - Metodi utilizzati:
-  - `SCH.requireDeleteMemory(slaveAddress)`; -> metodo che ritorna il numero di byte cancellati e richiede alla scheda Slave di cancellare la memoria.
+  - `SCH.requireDeleteMemory(slaveAddress)`: metodo che ritorna il numero di byte cancellati e richiede alla scheda Slave di cancellare la memoria.
 
 
 #### `int newTimestamp()`
@@ -176,7 +176,7 @@ Metodo che richiede alla scheda Slave connessa al pluviometro di cancellare la m
 Metodo che ritorna il numero di timestamp presenti nella memoria della scheda Slave ancora da leggere.
 
 - Metodi utilizzati:
-  - `SCH.requireNewTimestamp(slaveAddress)` -> ritorna il numero di byte di nuovi timestamp presenti in memoria;
+  - `SCH.requireNewTimestamp(slaveAddress)`: ritorna il numero di byte di nuovi timestamp presenti in memoria;
 
 ## SlaveComunicationHandler - SCH
 
@@ -205,7 +205,7 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 
 **Privati:**
 
-- `byte BYTERATE` -> corrisponde al numero di byte da inviare al massimo nel bus I2C.
+- `byte BYTERATE`: corrisponde al numero di byte da inviare al massimo nel bus I2C.
 
 ### SCH Metodi
 
@@ -386,8 +386,8 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-- `Timestamp * timestampArray` -> puntatore all'array di Timestamp che verrà creato a seconda del numero di byte compressi che l'oggetto della classe riceverà nel costruttore. Ogni 6 byte (numero di byte per un timestamp), verrà creato un oggetto di tipo Timestamp con le informazioni decodificate nel formato corretto.
-- `int sizeOf` -> intero che rappresenta il numero dei Timestamp che si trovano in `timestampArray`
+- `Timestamp * timestampArray`: puntatore all'array di Timestamp che verrà creato a seconda del numero di byte compressi che l'oggetto della classe riceverà nel costruttore. Ogni 6 byte (numero di byte per un timestamp), verrà creato un oggetto di tipo Timestamp con le informazioni decodificate nel formato corretto.
+- `int sizeOf`: intero che rappresenta il numero dei Timestamp che si trovano in `timestampArray`
 
 ### TsC Metodi
 
