@@ -196,7 +196,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 - ####`byte* getNewTimestamp(int _from,int _howmany,bool _letUnread)`
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
- Metodo che ritorna un array di byte grande [_howmany] contenente i timestamp inseriti in memoria non ancora letti compresi in un determinato intervallo;
+ Metodo che ritorna un array di byte, di dimensioni [_howmany], contenente i timestamp inseriti in memoria non ancora letti, compresi in un determinato intervallo;
   - Parametri:
     - `bool _letUnread`:
       - `true`: mantiene i timestamp in memoria come non letti;
