@@ -93,15 +93,15 @@ Inoltre viene tenuta traccia dei dati che sono già stati letti dalla scheda Mas
 
 **Privati**
 
-- `int MEMORYADD` -> intero rappresentante l'indirizzo della memoria EEPROM esterna;
-- `int RTCADD` -> intero rappresentante l'indirizzo della tiny RTC;
-- `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
+- `int MEMORYADD`: intero rappresentante l'indirizzo della memoria EEPROM esterna;
+- `int RTCADD`: intero rappresentante l'indirizzo della tiny RTC;
+- `int unsigned MAXMEMORY*`: intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
   - **Note:** nel caso in cui si utilizzi una memoria più grande questa variabile andrà modificata di conseguenza.
-- `int MAXSTACK` -> intero che dipende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
-- \*`int unsigned currentPosition` -> intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
-- \* `int unsigned lastTimestampPosition;` -> intero che rappresenta la posizione logica\** dell'ultimo timestamp letto dalla scheda Master;
-- \* `int unsigned timestampCount` -> intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
-- ` bool interrupted` -> booleana rappresentante la necessità di effettuare un salvataggio in memoria del timestamp.
+- `int MAXSTACK`: intero che dipende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp. MAXSTACK = MAXMEMORY/6;`
+- \*`int unsigned currentPosition`: intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
+- \* `int unsigned lastTimestampPosition`: intero che rappresenta la posizione logica\** dell'ultimo timestamp letto dalla scheda Master;
+- \* `int unsigned timestampCount`: intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
+- ` bool interrupted`: booleana rappresentante la necessità di effettuare un salvataggio in memoria del timestamp.
 
 
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
@@ -435,10 +435,10 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 
 **Privati:**
 
-- `byte requestType` -> byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler in risposta al byte inviato dalla scheda Master. Di default viene settata a 255 (nessuna azione da effettuare). Questo valore è stato scelto appositamente, poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1. Nel caso di un problemi di comunicazione non verrà preparata alcun tipo di azione;
-- `AbstractAction* action` -> puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
-- `unsigned int buffer` -> intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
-- `unsigned int MAXRAM` -> intero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
+- `byte requestType`: byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler in risposta al byte inviato dalla scheda Master. Di default viene settata a 255 (nessuna azione da effettuare). Questo valore è stato scelto appositamente, poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1. Nel caso di un problemi di comunicazione non verrà preparata alcun tipo di azione;
+- `AbstractAction* action`: puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
+- `unsigned int buffer`: intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
+- `unsigned int MAXRAM`: intero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
