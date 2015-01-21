@@ -8,6 +8,7 @@
 * [[ TimestampContainer | Documentazione-libreria-Master#timestampcontainer---tsc ]]
 * [[ Timestamp | Documentazione-libreria-Master#timestamp---ts ]]
 * [[ Converter | Documentazione-libreria-Master#converter---cnv ]]
+
 [Documentazione Scheda Slave](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-Scheda-Slave)
 * [MemoryHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MemoryHandler)
 * [MasterComunicationHandler](https://github.com/GregoSwe/pluviometroI2c/wiki/MasterComunicationHandler)
