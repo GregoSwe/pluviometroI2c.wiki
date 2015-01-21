@@ -128,11 +128,11 @@ Private:
 ### SIC Descrizione Metodi
 
 - Pubblici
-        - [[SlaveIntefaceClass(byte _slaveAddress) | Documentazione-libreria-Master#slaveinterfaceclassbyte-_slaveaddress]]
-        - [[TimestampContainer requireTimestamp() | Documentazione-libreria-Master#timestampcontainer-requiretimestamp]]
-        - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
-        - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
-      - Privati
+  - [[SlaveIntefaceClass(byte _slaveAddress) | Documentazione-libreria-Master#slaveinterfaceclassbyte-_slaveaddress]]
+  - [[TimestampContainer requireTimestamp() | Documentazione-libreria-Master#timestampcontainer-requiretimestamp]]
+  - [[int resetMemory() | Documentazione-libreria-Master#int-resetmemory]]
+  - [[int newTimestamp() | Documentazione-libreria-Master#int-newtimestamp]]
+- Privati
 
 Pubblici:
 
@@ -230,6 +230,18 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 ### SCH Descrizione Metodi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
+
+- Pubblici
+  - [[ SlaveComunicationHandler() |  Documentazione-libreria-Master#slavecomunicationhandler]]
+  - [[ int requireNewTimestamp(byte _slaveAddress) |  Documentazione-libreria-Master#int-requirenewtimestampbyte-_slaveaddress]]
+  - [[ int requireUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requireusedmemorybyte-_slaveaddress]]
+  - [[ int requireDeleteMemory(byte _slaveAddress) |  Documentazione-libreria-Master#int-requiredeletememorybyte-_slaveaddress]]
+  - [[ byte* getNewTimestamp(byte _slaveAddress, bool _letUnread) |  Documentazione-libreria-Master#byte-getnewtimestampbyte-_slaveaddress-bool-_letunread]]
+  - [[ byte* getUsedMemory(byte _slaveAddress) |  Documentazione-libreria-Master#byte-getusedmemorybyte-_slaveaddress]]
+- Privati
+  - [[ void prepareSlaveRequest(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master#void-prepareslaverequestbyte-_slaveaddress-byte-_requesttype ]]
+  - [[ byte* requireBytes(byte _slaveAddress, byte _requestType, int _howManyBytes) | Documentazione-libreria-Master#byte-requirebytesbyte-_slaveaddress-byte-_requesttype-int-_howmanybytes ]]
+  - [[ int requireInteger(byte _slaveAddress, byte _requestType) | Documentazione-libreria-Master#int-requireintegerbyte-_slaveaddress-byte-_requesttype ]]
 
 **Pubblici:**
 
@@ -398,6 +410,14 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+- Pubblici
+  - [[ TimestampContainer(byte * _rawByte, int _size) | Documentazione-libreria-Master#timestampcontainerbyte--_rawbyte-int-_size ]]
+  - [[ Timestamp value(int i) | Documentazione-libreria-Master#timestamp-valueint-i ]]
+  - [[ Timestamp &get(int i) | Documentazione-libreria-Master#timestamp-getint-i ]]
+  - [[ int size() | Documentazione-libreria-Master#int-size ]]
+  - [[ ~TimestampContainer() | Documentazione-libreria-Master#timestampcontainer ]]
+
+
 **Pubblici:**
 
 #### `TimestampContainer(byte * _rawByte, int _size)`
@@ -514,6 +534,17 @@ Questa classe rende semplice l'utilizzo di queste informazioni
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
+- Pubblici
+  - [[ Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c) | Documentazione-libreria-Master#timestampbyte-_dbyte-_mint-_ybyte-_hbyte-_mmbyte-_sint-_c ]]
+  - [[ Timestamp() | Documentazione-libreria-Master#timestamp ]]
+  - [[ byte day() | Documentazione-libreria-Master#byte-day ]]
+  - [[ byte month() | Documentazione-libreria-Master#byte-month ]]
+  - [[ int year() | Documentazione-libreria-Master#int-year]]
+  - [[ byte hour() | Documentazione-libreria-Master#byte-hour]]
+  - [[ byte minute() | Documentazione-libreria-Master#byte-minute]]
+  - [[ byte second() | Documentazione-libreria-Master#byte-second]]
+  - [[ byte counter() | Documentazione-libreria-Master#byte-counter]]
+
 #### `Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c)`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
@@ -629,6 +660,11 @@ Questa classe è stata creata per fornire tutti i metodi di necessari per la con
 ### Cnv Descrizione Metodi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
+
+- Protetti
+  - [[ int get_info(byte* _byteArray,int _type) | Documentazione-libreria-Master#int-get_infobyte-_bytearrayint-_type ]]
+  - [[ void decompress(byte * _compressedByte, int * _integerArray) | Documentazione-libreria-Master#void--decompressbyte--_compressedbyte-int--_integerarray ]]
+
 
 **Protetti:**
 
