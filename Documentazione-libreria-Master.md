@@ -1,7 +1,10 @@
 #Descrizione
 
 Questa libreria dovrà essere aggiunta al modulo che si intende utilizzare come nodo Master per effettuare interrogazioni con la scheda Slave connessa al pluviometro.
-Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente come avviene per la libreria Wire) denominato `SlaveInterface`, il quale fornisce dei metodi per potersi interfacciare tramite protocollo I2C con la scheda Slave. 
+Per l'utilizzo della libreria viene fornita un oggetto precreato (esattamente come avviene per la libreria Wire) denominato `SlaveInterface`, il quale fornisce dei metodi per potersi interfacciare tramite protocollo I2C con la scheda Slave. 
+Es:
+
+    TimestampContainer newTimestamps = SlaveInterface.requireTimestamp();
 
 #Indice
 
@@ -163,7 +166,7 @@ Metodo che ritorna un oggetto di tipo `TimestampContainer` contenente tutti i nu
 [[ torna su | Documentazione-libreria-Master#indice]]
 
 
-Metodo che richiede alla scheda Slave connessa al pluviometro di cancellare la memoria all'interno della memoria EEPROM esterna e di ripristinare i contatori, infine ritorna il numero di byte che sono stati cancellati.
+Metodo che richiede alla scheda Slave connessa al pluviometro di cancellare i dati salvati all'interno della memoria EEPROM esterna e di ripristinare i contatori. Infine ritorna il numero di byte che sono stati cancellati.
 
 - Metodi utilizzati:
   - `SCH.requireDeleteMemory(slaveAddress)`: metodo che ritorna il numero di byte cancellati e richiede alla scheda Slave di cancellare la memoria.
@@ -253,7 +256,7 @@ Componente software adibita alla comunicazione con la scheda Slave connessa al p
 Costruttore della classe
 
 - Parametri direttamente modificati:
-  - `byte BYTERATE`: viene impostato a 30 di default, in quanto 32 è il limite fisico, portato a 30 per poter inviare facilmente 5 timestamp alla volta da 6 byte ciascuno.
+  - `byte BYTERATE`: viene impostato a 30 di default. 32  byte è il limite fisico supportato dal bus I2C, portato a 30 per poter inviare facilmente 5 timestamp alla volta da 6 byte ciascuno.
 
 #### `int requireNewTimestamp(byte _slaveAddress)`
 
@@ -344,7 +347,7 @@ Metodo che ritorna i byte richiesti attraverso protocollo I2C alla scheda Slave 
   - `int _howManyBytes`: numero di Byte che devono essere richiesti alla scheda Slave.
 - Metodi utilizzati:
   - `prepareSlaveRequest(_slaveAddress,_requestType)`: metodo utilizzato per preparare la scheda Slave ad inviare i dati richiesti a seconda del _requestType.
-- **Note**: in questo metodo vengono effettuate più richieste tramite protocollo I2C, poichè non è possibile richiedere più di 30 byte alla volta. Quindi nel caso in cui si richiedono più di 30 byte, all'interno del metodo vengono effettuate il numero adeguato di richieste su protocollo I2C alla scheda Slave, la quale a sua volta è programmata per rispondere con i byte corretti di volta in volta.
+- **Note**: in questo metodo vengono effettuate più richieste tramite protocollo I2C, poiché non è possibile richiedere più di 30 byte alla volta. Quindi nel caso in cui si richiedono più di 30 byte, all'interno del metodo vengono effettuate il numero adeguato di richieste su protocollo I2C alla scheda Slave, la quale, a sua volta, è programmata per rispondere con i byte corretti.
 
     
 ##### `int requireInteger(byte _slaveAddress, byte _requestType)`
@@ -365,7 +368,7 @@ Metodo che ritorna un intero richiesto tramite protocollo I2C alla scheda Slave 
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-Classe adibita per convertire i byte compressi contenenti le informazioni dei timestamp, ricevuti tramite protocollo I2C dalla scheda Slave,in un formato più facilmente utilizzabile. Oltre a convertire i byte, questa classe è progettate per funzionare da collezione di oggetti di tipo [[ Timestamp | Documentazione-libreria-Master#timestamp---ts]] e fornire un'interfaccia per potervi accedere.
+Classe adibita per convertire i byte compressi contenenti le informazioni dei timestamp, ricevuti tramite protocollo I2C dalla scheda Slave, in un formato più facile da utilizzabile. Oltre a convertire i byte, questa classe è progettata per funzionare da collezione di oggetti di tipo [[ Timestamp | Documentazione-libreria-Master#timestamp---ts]] e fornire un'interfaccia per potervi accedere.
 
 **Ereditarietà:** questa classe è sottoclasse della classe [[Converter | Documentazione-libreria-Master#converter---cnv]] 
 
@@ -386,7 +389,7 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-- `Timestamp * timestampArray`: puntatore all'array di Timestamp che verrà creato a seconda del numero di byte compressi che l'oggetto della classe riceverà nel costruttore. Ogni 6 byte (numero di byte per un timestamp), verrà creato un oggetto di tipo Timestamp con le informazioni decodificate nel formato corretto.
+- `Timestamp * timestampArray`: puntatore all'array di Timestamp. Alla creazione dell'oggetti, l'arra viene inizializzato a seconda del numero di byte compressi che l'oggetto della classe riceverà nel costruttore. Ogni 6 byte (numero di byte per un timestamp), verrà creato un oggetto di tipo Timestamp con le informazioni decodificate nel formato corretto.
 - `int sizeOf`: intero che rappresenta il numero dei Timestamp che si trovano in `timestampArray`
 
 ### TsC Metodi
@@ -434,7 +437,7 @@ Costruttore della classe, nella quale viene costruito tramite operatore `new` un
 - Variabili direttamente modificate:
   - `Timestamp* timestampArray`;
   - `int sizeOf`.
-- **Note**: l'array di byte _rawByte, concluso il costruttore, verrà eliminato tramite l'operatore `delete []`, così da liberare la memoria da informazioni ridondanti, in quanto i parametri contenuti nei byte compressi, ora sono memorizzati in un formato più compressibile ed accessibile.
+- **Note**: l'array di byte _rawByte, concluso il costruttore, verrà eliminato tramite l'operatore `delete []`, così da liberare la memoria da informazioni ridondanti, in quanto i parametri contenuti nei byte compressi, ora sono memorizzati in un formato più compressibile ed accessibile nell'array di Timestamp.
 
 #### `Timestamp value(int i)`
 
