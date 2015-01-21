@@ -511,8 +511,131 @@ Costruttore della classe; vengono inizializzate le variabili.
   - byte _second;
   - int _counter;  
 
+#### `Timestamp()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Costruttore della classe di default. Necessario in Arduino perché non è possibile immettere valori di default alle variabili.
+
+- Variabili direttamente modificate:
+  - byte _day;
+  - byte _month;
+  - int _year;
+  - byte _hour;
+  - byte _minute;
+  - byte _second;
+  - int _counter;  
+
+#### `byte day()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore del giorno del mese.
+
+#### `byte month()` 
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore del mese dell'anno.
+
+#### `int year()`    
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore dell'anno.
+
+#### `byte hour()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore dell'ora del giorno.
+
+#### `byte minute()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore dei minuti dell'ora.
+
+#### ` byte second()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore dei secondi del minuto.
+#### `int counter()`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Metodo che ritorna il valore dei contatore del timestamp.
+
 ## Converter - Cnv
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+Questa classe è stata creata per fornire tutti i metodi di necessari per la conversione dei byte compressi di un timestamp in un formato più facilmente utilizzabile.
+
 ### Cnv Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+    public:
+
+**Privati:**
+
+    private:
+
+
 ### Cnv Descrizione Attributi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Privati:**
+
 ### Cnv Metodi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Protetti:**
+
+    protected:
+      int get_info(byte* _byteArray,int _type);
+      void  decompress(byte * _compressedByte, int * _integerArray);
+
+**Note:** i metodi in questione sono stati implementati protetti e non privati per poter essere utilizzati dalle classi che derivano da questa.
+
 ### Cnv Descrizione Metodi
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Protetti:**
+
+#### `int get_info(byte* _byteArray,int _type)`
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+#### `void  decompress(byte * _compressedByte, int * _integerArray)`
+
+Metodo che inserisce nell'array di interi _integerArray i byte di un timestamp compressi in _compressedByte
+
+- Parametri:
+  - `byte * _compressedByte`: array di byte contenente i byte compressi del timestamp (dimensione: 6 byte);
+  - ` int * _integerArray`: array di interi nel quale verranno inseriti i valori decompressi del timestamp (dimensione 7 int).
+- **Note**: il chiamante del metodo dovrà inizializzare un array di interi int x[7] e passarlo come parametro. Dopo aver utilizzato il metodo l'array conterrà:
+  - x[0]: valore del **giorno**;
+  - x[1]: valore del **mese**;
+  - x[2]: valore dell'**anno**;
+  - x[3]: valore dell'**ora**;
+  - x[4]: valore dei **minuti**;
+  - x[5]: valore dei **secondi**;
+  - x[6]: valore del **contatore**;
+
+[[ torna su | Documentazione-libreria-Master#indice]]
+
+**Pubblici:**
+
+**Protetti:**
