@@ -654,6 +654,8 @@ Metodo che inserisce nell'array di interi _integerArray i byte di un timestamp c
 - Parametri:
   - `byte * _compressedByte`: array di byte contenente i byte compressi del timestamp (dimensione: 6 byte);
   - ` int * _integerArray`: array di interi nel quale verranno inseriti i valori decompressi del timestamp (dimensione 7 int).
+- Metodi utilizzati:
+  - `int get_info(byte* _byteArray,int _type)`: metodo per il recupero delle informazioni decompresse.
 - **Note**: il chiamante del metodo dovrà inizializzare un array di interi int x[7] e passarlo come parametro. Dopo aver utilizzato il metodo l'array conterrà:
   - x[0]: valore del **giorno**;
   - x[1]: valore del **mese**;
