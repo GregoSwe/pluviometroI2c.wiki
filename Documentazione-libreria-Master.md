@@ -51,6 +51,15 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Metodi | Documentazione-libreria-Master#ts-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#ts-descrizione-metodi]]
       - Pubblici
+        - [[ Timestamp(byte _d,byte _m,int _y,byte _h,byte _mm,byte _s,int _c) | Documentazione-libreria-Master#timestampbyte-_dbyte-_mint-_ybyte-_hbyte-_mmbyte-_sint-_c ]]
+        - [[ Timestamp() | Documentazione-libreria-Master#timestamp ]]
+        - [[ byte day() | Documentazione-libreria-Master#byte-day ]]
+        - [[ byte month() | Documentazione-libreria-Master#byte-month ]]
+        - [[ int year() | Documentazione-libreria-Master#int-year]]
+        - [[ byte hour() | Documentazione-libreria-Master#byte-hour]]
+        - [[ byte minute() | Documentazione-libreria-Master#byte-minute]]
+        - [[ byte second() | Documentazione-libreria-Master#byte-second]]
+        - [[ byte counter() | Documentazione-libreria-Master#byte-counter]]
       - Privati
 -  _**[[Converter - Cnv | Documentazione-libreria-Master#converter---cnv]]**_
   - [[Attributi | Documentazione-libreria-Master#cnv-attributi]]
@@ -58,7 +67,9 @@ Per l'utilizzo della libreria viene fornita un oggetto prestabilito (esattamente
   - [[Metodi | Documentazione-libreria-Master#cnv-metodi]]
     - [[Descrizione Metodi | Documentazione-libreria-Master#cnv-descrizione-metodi]]
       - Pubblici
-      - Privati
+      - Protetti
+        - [[ int get_info(byte* _byteArray,int _type) | Documentazione-libreria-Master#int-get_infobyte-_bytearrayint-_type ]]
+        - [[ void decompress(byte * _compressedByte, int * _integerArray) | Documentazione-libreria-Master#void--decompressbyte--_compressedbyte-int--_integerarray ]]
 
 #Componenti Software
 
