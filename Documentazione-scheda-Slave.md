@@ -61,8 +61,8 @@ Inoltre vengono fornite funzionalità per l' [[ottimizzazione dello spazio occup
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
-Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
+Componente software adibita alla gestione, in lettura e scrittura, della memoria interna ed esterna, all'interrogazione della RTC per il recupero della data e l'ottimizzazione dello spazio in memoria.
+Inoltre viene tenuta traccia dei dati che sono già stati letti dalla scheda Master e quelli che devono ancora essere letti.
 ## MH Attributi
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
@@ -93,16 +93,16 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 **Privati**
 
-- `int MEMORYADD` -> intero rappresentante l'indirizzo fisico nel bus della memoria EEPROM esterna;
-- `int RTCADD` -> intero rappresentante l'indirizzo fisico nel bus della tiny RTC;
+- `int MEMORYADD` -> intero rappresentante l'indirizzo della memoria EEPROM esterna;
+- `int RTCADD` -> intero rappresentante l'indirizzo della tiny RTC;
 - `int unsigned MAXMEMORY*`-> intero rappresentante il numero di byte della memoria (32768 per la memoria utilizzata);
-- `int MAXSTACK` -> intero dipendende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
+  - **Note:** nel caso in cui si utilizzi una memoria più grande questa variabile andrà modificata di conseguenza.
+- `int MAXSTACK` -> intero che dipende da MAXMEMORY e il numero di byte utilizzato per rappresentare un singolo timestamp: in questo caso 6. `MAXSTACK = MAXMEMORY/6;`
 - \*`int unsigned currentPosition` -> intero che rappresenta sia il numero totale di timestamp salvati in memoria, sia la posizione logica\** in cui abbiamo salvato l'ultimo timestamp
 - \* `int unsigned lastTimestampPosition;` -> intero che rappresenta la posizione logica\** dell'ultimo timestamp letto dalla scheda Master;
 - \* `int unsigned timestampCount` -> intero che rappresenta il numero di timestamp inseriti dall'ultima lettura effettuata dalla scheda Master;
 - ` bool interrupted` -> booleana rappresentante la necessità di effettuare un salvataggio in memoria del timestamp.
 
--
 
 \* Questa variabile viene salvata all'interno della memoria EEPROM del microcontrollore della scheda Arduino, aggiornata quando necessario e caricata in memoria alla costruzione della classe.
 
@@ -166,7 +166,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
- Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), ai quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
+ Metodo in cui viene interrogato il componente RTC per recuperare parte delle informazioni del timestamp (giorno, mese, anno, ora, minuti, secondi), alle quali verrà aggiunto un contatore che identifica il numero del timestamp inserito dall'ultima lettura effettuata. Una volta recuperate le informazioni verranno compresse secondo il formato indicato per risparmiare più byte possibili e salvati nella memoria estera correttamente;
   - Metodi usati:
     - `ask_time()`;
     - `compressInformation()`;
@@ -301,7 +301,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
   
-  Metodo che legge dalla EEPROM interna al microcontrollore le variabili salvate al suo interno e inizializza le suddette variabili con i valori appropriati.
+  Metodo che legge dalla EEPROM interna al microcontrollore le variabili salvate al suo interno e le inizializza con i valori appropriati.
   - Variabili direttamente modificate:
     - `currentPosition`;
     - `timestampCount`;
@@ -311,7 +311,7 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-  Metodo che trasforma le informazioni a 8byte del timestamp e le comprime in 6byte.
+  Metodo che trasforma le informazioni a 8byte del timestamp in 6byte tramite un algoritmo di compressione.
   - Parametri:
     - ` _compressedValue`(modificato all'interno del metodo): puntatore ad un array di byte nel quale verranno inseriti i valori compressi del timestamp;
     - `_array`: array di interi nel quale sono presenti le informazioni non compresse del timestamp.
@@ -387,15 +387,15 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
   - Metodi usati:
     - `readEEPROM()`:
 
-####`void updateCounter(int, int, int)`   
+####`void updateCounter(int _old, int _new, int _type)`   
    
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
   Metodo che modifica il valore di un contatore all'interno della memoria EEPROM del microcontrollore
   - Parametri:
-    - `int`: intero rappresentante il vecchio valore della variabile;
-    - `int`: intero rappresentante il nuovo valore da salvare in memoria;
-    - `int`: intero rappresentate il tipo di contatore che si intende modificare.
+    - `int _old`: intero rappresentante il vecchio valore della variabile;
+    - `int _new`: intero rappresentante il nuovo valore da salvare in memoria;
+    - `int _type`: intero rappresentate il tipo di contatore che si intende modificare.
   - Varie:
     - Questo metodo è ottimizzato per fare meno scritture in memoria possibili: il secondo byte utilizzato per rappresentare l'intero che identifica il contatore viene aggiornato in memoria una volta ogni 256.
 
@@ -406,8 +406,10 @@ Inoltre gestisce la memoria per tenere traccia dei dati che sono già stati lett
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
-Componente software dedicato alla comunicazione I2C con la scheda Master attraverso un protocollo di istruzioni che prevedono prima la ricezione di un byte con il quale viene deciso il tipo di azione da effettuare e il caricamento in RAM delle varie variabili da inviare e poi su richiesta della scheda Master, i valori precedentemente richiesti vengono inviati.
-Ogni allocazione di memoria nello HEAP viene liberato al momento opportuno.
+Componente software dedicato alla comunicazione I2C con la scheda Master attraverso un protocollo di istruzioni che prevedono, prima la ricezione di un byte con il quale viene deciso il tipo di azione da effettuare e il caricamento in RAM delle varie variabili da inviare, poi, su richiesta della scheda Master, l'invio dei valori precedentemente richiesti.
+
+**Note:**
+- Ogni allocazione di memoria nello HEAP viene liberato al momento opportuno.
 
 Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Documentazione-scheda-Slave#memoryhandler---mh ]]
 
@@ -433,10 +435,10 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 
 **Privati:**
 
-- `byte requestType` -> byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler, di default è settata a 255 che identifica la mancanza di azioni da effettuare. Questo valore è stato scelto appositamente poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1, così nel caso di un problema di comunicazione non verrà preparata alcun tipo di azione;
+- `byte requestType` -> byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler in risposta al byte inviato dalla scheda Master. Di default viene settata a 255 (nessuna azione da effettuare). Questo valore è stato scelto appositamente, poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1. Nel caso di un problemi di comunicazione non verrà preparata alcun tipo di azione;
 - `AbstractAction* action` -> puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
 - `unsigned int buffer` -> intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
-- `unsigned int MAXRAM` -> itero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
+- `unsigned int MAXRAM` -> intero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master.
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
