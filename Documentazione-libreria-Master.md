@@ -47,7 +47,7 @@ Es:
         - [[ Timestamp value(int i) | Documentazione-libreria-Master#timestamp-valueint-i ]]
         - [[ Timestamp &get(int i) | Documentazione-libreria-Master#timestamp-getint-i ]]
         - [[ int size() | Documentazione-libreria-Master#int-size ]]
-        - [[ ~TimestampContainer() | Documentazione-libreria-Master#timestampcontainer ]]
+        - [[ void clear() | Documentazione-libreria-Master#void-clear ]]
       - Privati
 -  _**[[Timestamp - Ts | Documentazione-libreria-Master#timestamp---ts]]**_
   - [[Attributi | Documentazione-libreria-Master#ts-attributi]]
@@ -373,6 +373,8 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
 
 **Ereditarietà:** questa classe è sottoclasse della classe [[Converter | Documentazione-libreria-Master#converter---cnv]] 
 
+**NOTE:** Questa classe occupa memoria nello heap, ricordarsi di utilizzare `.clear()` quando non si intende più utilizzare l'oggetto, così da liberare memoria RAM.
+
 ### TsC Attributi
 
 [[ torna su | Documentazione-libreria-Master#indice]]
@@ -403,7 +405,7 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
     Timestamp value(int i);
     Timestamp &get(int i);
     int size();
-    ~TimestampContainer();
+    void clear();
 
 **Privati:**
 
@@ -419,7 +421,7 @@ Classe adibita per convertire i byte compressi contenenti le informazioni dei ti
   - [[ Timestamp value(int i) | Documentazione-libreria-Master#timestamp-valueint-i ]]
   - [[ Timestamp &get(int i) | Documentazione-libreria-Master#timestamp-getint-i ]]
   - [[ int size() | Documentazione-libreria-Master#int-size ]]
-  - [[ ~TimestampContainer() | Documentazione-libreria-Master#timestampcontainer ]]
+  - [[ void clear() | Documentazione-libreria-Master#void-clear ]]
 
 
 **Pubblici:**
@@ -466,11 +468,11 @@ Metodo che ritorna il numero dei Timestamp contenuti all'interno dell'oggetto Ti
 
 
 
-#### `~TimestampContainer()`
+#### `void clear()`
 
 [[ torna su | Documentazione-libreria-Master#indice]]
 
-Distruttore della classe che si preoccupa di cancellare timestampArray tramite l'operazione `delete[]`, in modo da liberare la memoria.
+Metodo utilizzato per pulire dalla memoria i dati contenuti all'interno dell'oggetto TimestampContainer tramite l'operazione `delete []`
 
 - Variabili direttamente modificate:
   - `Timestamp* timestampArray`: viene effettuata la `delete[]` dell'intero array.
