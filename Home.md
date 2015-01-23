@@ -1,5 +1,25 @@
 Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.it), studente universitario dell'Università degli Studi di Padova durante un periodo di stage presso ARPA Veneto.
 ********************************
+###Esempio utilizzo libreria Master
+
+Esempio utilizzo libreria Master:
+
+    TimestampContainer container = SlaveInterface.requireTimestamp() // recupero i nuovi timestamp dallo Slave
+    for(int i = 0; i < container.size(); i++) // scorro tutti i Timestamp contenuti dentro il container
+    {
+       Timestamp tmstmp = container.value(i); // recupero il Timestamp i-esimo dal container
+       Serial.println(tmstmp.day());   // stampo il giorno del mese
+       Serial.println(tmstmp.month()); // stampo il mese dell'anno
+       Serial.println(tmstmp.year());  // stampo l'anno
+       Serial.println(tmstmp.hour());  // stampo l'ora del giorno
+       Serial.println(tmstmp.minute());// stampo i minuti dell'ora
+       Serial.println(tmstmp.second());// stampo i secondi del minuto
+       Serial.println(tmstmp.counter());// stampo il contatore del Timestamp
+       Serial.print(***);
+     }
+     
+     container.clear(); // rilascio la memoria occupata dal TimestampContainer
+
 ###Documentazione:
 - [Scheda Slave](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave)
 - [Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-libreria-Master)
