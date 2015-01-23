@@ -216,7 +216,7 @@ Inoltre viene tenuta traccia dei dati che sono già stati letti dalla scheda Mas
     - `lastTimestampPosition`.
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`.
-    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
+    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 900byte si faranno più richieste divise in blocchi. \*
 
 ####`int memoryUsed()`
 
@@ -246,7 +246,7 @@ Inoltre viene tenuta traccia dei dati che sono già stati letti dalla scheda Mas
       - `getMemory()`.
   - Varie:
     - Memoria HEAP: questo metodo occupa memoria nello HEAP tramite l'operatore `NEW`;
-    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 1200byte si faranno più richieste divise in blocchi. \*
+    - Metodo utilizzato per risolvere il problema della RAM limitata di Arduino UNO. Per inviare memoria superiore a 900byte si faranno più richieste divise in blocchi. \*
 
 ####`void checkInterrupt()`
 
@@ -280,10 +280,10 @@ Inoltre viene tenuta traccia dei dati che sono già stati letti dalla scheda Mas
 \* Esempio:
 
     1500byte da richiedere
-    1° blocco -> [1200];
-    2° blocco -> [300];
+    1° blocco -> [900];
+    2° blocco -> [800];
 
-1200 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
+900 byte sono una misura testata, utilizzare sempre multipli di 30 poiché i protocolli di invio dei dati sono da 30byte alla volta.
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
