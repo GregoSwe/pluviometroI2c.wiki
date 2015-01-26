@@ -2,6 +2,8 @@
 
 [[Ottimizzazione Memoria | ottimizzazione-dello-spazio-occupato-in-memoria]]
 
+[Test Antirimbalzo](https://github.com/GregoSwe/pluviometroI2c/wiki/Test-Antirimbalzo)
+
 [Documentazione Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-Libreria-Master)
 * [[ SlaveInterface | Documentazione-libreria-Master#slaveinterfaceclass---sic ]]
 * [[ SlaveComunicationHandler | Documentazione-libreria-Master#slavecomunicationhandler---sch ]]
