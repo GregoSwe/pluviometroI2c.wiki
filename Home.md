@@ -26,7 +26,8 @@ Esempio utilizzo libreria Master:
 ###Documentazione:
 - [Scheda Slave](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave)
 - [Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-libreria-Master)
-
+- [Ottimizzazione Memoria](https://github.com/GregoSwe/pluviometroI2c/wiki/ottimizzazione-dello-spazio-occupato-in-memoria)
+- [Test Antirimbalzo](https://github.com/GregoSwe/pluviometroI2c/wiki/Test-Antirimbalzo)
 *********************************
 ###Componenti utilizzate:
 - Memoria EEPROM 24LC256 da 32kb;
