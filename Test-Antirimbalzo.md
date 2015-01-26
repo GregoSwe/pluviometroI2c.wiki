@@ -6,4 +6,10 @@ Questo problema può essere risolto in due modi:
 
 Nel seguente progetto si è deciso di applicare sia una soluzione Hardware, lungi dal mio lavoro, sia una soluzione Software.
 
-Come si può notare dall'immagine
+Per effettuare questo test ho mosso manualmente la bascula il più velocemente possibile. Come si può notare dall'immagine, nessuna delle basculate supera i 0.5 secondi di intervallo fra l'una e l'altra, in quanto il tempo per l'antirimbalzo è stato impostato a 0.5 secondi
+
+![Immagine test antirimbalzo](https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/test_rimbalzo.png)
+
+E' stato poi effettuato un secondo test, privo di rimbalzo, per verificare quanto possa essere breve l'intervallo fra un rimbalzo simulato a mano e l'altro
+
+![Secondo test, senza Software antirimbalzo](https://github.com/GregoSwe/pluviometroI2c/blob/master/secondo_test_rimbalzo.png)
