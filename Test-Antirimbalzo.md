@@ -13,3 +13,7 @@ Per effettuare questo test ho mosso manualmente la bascula il più velocemente p
 E' stato poi effettuato un secondo test, privo di rimbalzo, per verificare quanto possa essere breve l'intervallo fra un rimbalzo simulato a mano e l'altro
 
 ![Secondo test, senza Software antirimbalzo](https://github.com/GregoSwe/pluviometroI2c/blob/master/secondo_test_rimbalzo.png)
+
+Ed infine un ultimo test per verificare l'entità del rimbalzo effettuando delle basculate non a mano
+
+![Test rimbalzo non manuale](https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/terzo_test_rimbalzo.png)
