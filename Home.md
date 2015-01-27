@@ -3,7 +3,8 @@ Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.i
 ###Esempio utilizzo libreria Master
 
 Esempio utilizzo libreria Master:
-int numberOfNewTimestamp = SlaveInterface.newTimestamp(); // recupero il numero di nuovi timestamp
+
+    int numberOfNewTimestamp = SlaveInterface.newTimestamp(); // recupero il numero di nuovi timestamp
     if(numberOfNewTimestamp() > 0) // verifico che ci siano nuovi timestamp da richiedere
     {
         for(int j =0; j<numberOfNewTimestamp;j = j+900) \*
