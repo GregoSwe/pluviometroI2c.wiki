@@ -39,7 +39,7 @@ Esempio utilizzo libreria Master:
 - Memoria EEPROM 24LC256 da 32kb;
 - Tiny RTC.
 
-![Schema connessioni]https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/schema_arduino.png)
+![Schema connessioni](https://raw.githubusercontent.com/GregoSwe/pluviometroI2c/master/schema_arduino.png)
 ********************************
 ###Librerie esterne utilizzate:
 
