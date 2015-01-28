@@ -438,7 +438,7 @@ Questo componente software utilizza i metodi pubblici di [[ MemoryHandler | Docu
 - `byte requestType`: byte che identifica il tipo di azione che deve essere preparata da MasterComunicationHandler in risposta al byte inviato dalla scheda Master. Di default viene settata a 255 (nessuna azione da effettuare). Questo valore è stato scelto appositamente, poiché se ci sono problemi di comunicazione I2C spesso vengono inviati bit a 1. Nel caso di un problemi di comunicazione non verrà preparata alcun tipo di azione;
 - `AbstractAction* action`: puntatore alla classe astratta che permette di creare un oggetto di tipo Action utilizzato per le comunicazioni con la scheda Master;
 - `unsigned int buffer`: intero utilizzato per sapere a che punto la comunicazione a blocchi con il master è arrivata;
-- `unsigned int MAXRAM`: intero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master. Variabile inizializzata a 900: quantità di memoria testata e sicura per evitare overflow di memoria.
+- `unsigned int MAXRAM`: intero che rappresenta la massima capacità di RAM dedicata dalla scheda slave per l'invio di un blocco di byte alla scheda Master. Variabile inizializzata a 900: quantità di memoria testata e sicura per evitare overflow di memoria con una scheda Arduino UNO con 2k di RAM.
 
 [[ torna su | Documentazione-scheda-Slave#indice]]
 
