@@ -28,6 +28,8 @@ Esempio utilizzo libreria Master:
 
 \* Poiché le schede Arduino possiedono capacità limitate di RAM, se ci sono più di 900 byte di dati da inviare, devono essere effettuate più richieste, perché ogni richiesta invia al massimo 900byte. Due richieste successive inviano i byte corretti: i primi 900 + i byte restanti.
 
+Nel caso in cui si possieda una scheda con maggiore capacità di memoria RAM, maggiore di 2K, si può modificare il valore della variabile `[MAXRAM](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-Scheda-Slave#mch-descrizione-degli-attributi)`, sempre con un numero multiplo di 30.
+
 ###Documentazione:
 - [Scheda Slave](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-scheda-Slave)
 - [Libreria Master](https://github.com/GregoSwe/pluviometroI2c/wiki/Documentazione-libreria-Master)
