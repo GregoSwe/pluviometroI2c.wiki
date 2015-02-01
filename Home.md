@@ -1,4 +1,7 @@
 Questo software è stato realizzato da Gregorini Marco (marco.grego[at]hotmail.it), studente universitario dell'Università degli Studi di Padova durante un periodo di stage presso ARPA Veneto.
+
+Il software e l'hardware collegati vanno installati sul pluviometro autocostruito riportato nelle fotografie allegate.
+
 ********************************
 ###Esempio utilizzo libreria Master
 
